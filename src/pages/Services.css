@@ -291,7 +291,169 @@
   line-height: 1.5;
 }
 
+/* STEM Video Spotlight in Services */
+.stem-video-spotlight {
+  margin-top: 3.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.spotlight-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.spotlight-phone-frame {
+  width: 100%;
+  max-width: 290px;
+  aspect-ratio: 9 / 16;
+  background: #0f172a;
+  border-radius: 36px;
+  border: 4px solid #334155;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.2), 0 0 20px rgba(59, 130, 246, 0.15);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spotlight-notch {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 75px;
+  height: 16px;
+  background: #1e293b;
+  border-radius: 10px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.spotlight-notch .notch-speaker {
+  width: 28px;
+  height: 4px;
+  background: #475569;
+  border-radius: 4px;
+}
+
+.spotlight-notch .notch-camera {
+  width: 6px;
+  height: 6px;
+  background: #0ea5e9;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.spotlight-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 32px;
+  background: #000;
+}
+
+.spotlight-live-tag {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.spotlight-badge {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0284c7;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.8rem;
+}
+
+.spotlight-info h3 {
+  font-size: 1.8rem;
+  color: #0f172a;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.spotlight-info p {
+  color: #475569;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.spotlight-checkmarks {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #334155;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.check-icon {
+  background: #dcfce7;
+  color: #16a34a;
+  font-weight: 800;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
 /* Responsive Design */
+@media (max-width: 900px) {
+  .stem-video-spotlight {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .spotlight-checkmarks {
+    text-align: left;
+  }
+
+  .spotlight-actions {
+    display: flex;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 768px) {
   .services-grid {
     grid-template-columns: 1fr;

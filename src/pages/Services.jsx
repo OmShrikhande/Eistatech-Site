@@ -148,6 +148,58 @@ const Services = () => {
                 <p>Mentoring students to build real working prototypes for state and national level STEM competitions.</p>
               </div>
             </div>
+
+            {/* Live Video Spotlight Section */}
+            <div className="stem-video-spotlight">
+              <div className="spotlight-visual">
+                <div className="spotlight-phone-frame">
+                  <div className="spotlight-notch">
+                    <span className="notch-speaker"></span>
+                    <span className="notch-camera"></span>
+                  </div>
+                  <iframe
+                    className="spotlight-iframe"
+                    src="https://www.youtube.com/embed/e63d2O7oPJ0?rel=0&modestbranding=1"
+                    title="Eistatech School Robotics & STEM Promotion"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  ></iframe>
+                </div>
+                <div className="spotlight-live-tag">
+                  <span className="live-dot"></span> Live School Workshop
+                </div>
+              </div>
+              <div className="spotlight-info">
+                <span className="spotlight-badge">🎥 Video Demonstration</span>
+                <h3>See How We Set Up Labs & Train Students</h3>
+                <p>
+                  Watch our mentors and young innovators in action. From assembling basic circuits to coding intelligent microcontrollers and competing in robotics expos, we make tech education tangible and fun.
+                </p>
+                <div className="spotlight-checkmarks">
+                  <div className="check-item">
+                    <span className="check-icon">✓</span>
+                    <div>
+                      <strong>Turnkey Lab Setup:</strong> Dedicated hardware workbenches, component racks, and testing tools.
+                    </div>
+                  </div>
+                  <div className="check-item">
+                    <span className="check-icon">✓</span>
+                    <div>
+                      <strong>Dedicated Trainers:</strong> Certified robotics instructors providing year-round guidance.
+                    </div>
+                  </div>
+                  <div className="check-item">
+                    <span className="check-icon">✓</span>
+                    <div>
+                      <strong>Standard STEM Curriculum:</strong> Graded books, project manuals, and video resources.
+                    </div>
+                  </div>
+                </div>
+                <button className="btn btn-primary" onClick={() => navigate('/contact')}>
+                  Schedule School Demo & Lab Setup
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </section>

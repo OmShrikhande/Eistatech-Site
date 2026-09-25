@@ -5,6 +5,7 @@ import './Home.css';
 const Home = () => {
   const navigate = useNavigate();
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
+  const [activeStemMedia, setActiveStemMedia] = useState('video');
 
   const videos = [
     '/Gallery/fish2.mp4',
@@ -61,12 +62,50 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
         <div className="container">
           <div className="school-stem-card fade-in-up">
             <div className="school-stem-visual">
-              <div className="stem-image-frame">
-                <img src="/Gallery/school_robotics.png" alt="School Students Learning IoT & Robotics" className="stem-image" />
-                <div className="stem-floating-badge">
-                  <span className="stem-icon">⚡</span> In-School Practical Curriculum
-                </div>
+              <div className="stem-media-tabs">
+                <button
+                  type="button"
+                  className={`stem-media-tab ${activeStemMedia === 'video' ? 'active' : ''}`}
+                  onClick={() => setActiveStemMedia('video')}
+                >
+                  ▶ Watch Promo Video
+                </button>
+                <button
+                  type="button"
+                  className={`stem-media-tab ${activeStemMedia === 'photo' ? 'active' : ''}`}
+                  onClick={() => setActiveStemMedia('photo')}
+                >
+                  📸 Classroom Photo
+                </button>
               </div>
+
+              {activeStemMedia === 'video' ? (
+                <div className="stem-phone-wrapper">
+                  <div className="stem-phone-frame">
+                    <div className="stem-phone-notch">
+                      <span className="notch-speaker"></span>
+                      <span className="notch-camera"></span>
+                    </div>
+                    <iframe
+                      className="stem-youtube-iframe"
+                      src="https://www.youtube.com/embed/e63d2O7oPJ0?rel=0&modestbranding=1"
+                      title="Eistatech School Robotics & STEM Promotion"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className="stem-phone-badge">
+                    <span className="live-dot"></span> Live School Session
+                  </div>
+                </div>
+              ) : (
+                <div className="stem-image-frame">
+                  <img src="/Gallery/school_robotics.png" alt="School Students Learning IoT & Robotics" className="stem-image" />
+                  <div className="stem-floating-badge">
+                    <span className="stem-icon">⚡</span> In-School Practical Curriculum
+                  </div>
+                </div>
+              )}
             </div>
             <div className="school-stem-info">
               <div className="school-label">Major Achievement</div>
@@ -83,8 +122,11 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                 <button className="btn btn-primary" onClick={() => navigate('/services')}>
                   <strong>View Training Program</strong>
                 </button>
-                <button className="btn btn-secondary-dark" onClick={() => navigate('/portfolio')}>
-                  View Student Projects
+                <button
+                  className="btn btn-secondary-dark"
+                  onClick={() => setActiveStemMedia(activeStemMedia === 'video' ? 'photo' : 'video')}
+                >
+                  {activeStemMedia === 'video' ? '📸 View Photo' : '▶ Watch Video'}
                 </button>
               </div>
             </div>

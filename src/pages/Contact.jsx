@@ -65,7 +65,7 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+
     if (!validateForm()) {
       return;
     }
@@ -100,7 +100,7 @@ const Contact = () => {
         message: '',
       });
 
-      
+
       setTimeout(() => setSubmitted(false), 8000);
     } catch (err) {
       console.error('EmailJS Error Details:', err);
@@ -157,7 +157,7 @@ const Contact = () => {
 
             <div className="contact-form-wrapper fade-in-up">
               <h2>Send us a Message</h2>
-              
+
               {submitted && (
                 <div className="success-message">
                   ✓ Thank you! Your message has been sent successfully. We'll get back to you soon.
@@ -238,6 +238,7 @@ const Contact = () => {
                     <option value="session">Session</option>
                     <option value="learning">Learning</option>
                     <option value="consultancy">Consultancy</option>
+                    <option value="robotics_lab_setup">Robotics lab setup</option>
                   </select>
                 </div>
 
@@ -254,8 +255,8 @@ const Contact = () => {
                   ></textarea>
                 </div>
 
-                <button 
-                  type="submit" 
+                <button
+                  type="submit"
                   className="btn btn-primary submit-btn"
                   disabled={loading}
                 >
