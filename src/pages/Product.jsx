@@ -9,10 +9,8 @@ const Product = () => {
 
 
   useEffect(() => {
-    document.title = 'Our Products | EISTATECH - Innovative Software Solutions';
+    document.title = 'Our Products | EISTATECH — Parikshan HMS & GeoPunch';
   }, []);
-
-
 
   const toggleExpand = (id) => {
     setExpandedProducts(prev => ({
@@ -30,9 +28,62 @@ const Product = () => {
 
   const products = [
     {
+      id: 'parikshan',
+      name: 'Parikshan — Hospital & Diagnostic Management ERP',
+      partnerBadge: '🏥 Strategic Healthcare Partnership · Rainbow Medinova Diagnostic',
+      tagline: 'Comprehensive Pathology, Radiology & Multi-Specialty Clinical ERP.',
+      logo: '/Gallery/parikshan_logo.jpg',
+      shortDesc: 'Parikshan is an enterprise-grade Hospital and Diagnostic Management Software (HMS & LIS) engineered by Eistatech. Deployed and trusted by Rainbow Medinova Diagnostic Services, it unifies clinical sample management, automated test reporting, patient billing, doctor referral analytics, and administrative governance in one robust platform.',
+      fullDesc: 'Built for high-volume diagnostic centers, laboratories, and multi-specialty hospitals, Parikshan eliminates manual paperwork and accelerates turnaround time for critical medical results. It features intelligent role-based access for reception staff, lab technicians, pathologists, and administrators, guaranteeing NABH-standard compliance, automated billing calculations, and reliable doctor commission tracking.',
+      stats: [
+        { label: 'Client Partner', value: 'Rainbow Medinova' },
+        { label: 'Key Modules', value: 'Pathology, Radiology & Billing' },
+        { label: 'Reporting', value: 'Instant NABH-Compliant PDF' },
+        { label: 'System Uptime', value: '99.9% Enterprise SLA' }
+      ],
+      features: [
+        'Complete Pathology & Lab Information Management System (LIMS)',
+        'Sample collection barcodes, tracking & multi-stage technician verification',
+        'Radiology & Clinical findings report templating with instant PDF generation',
+        'Rapid OPD/IPD Patient Registration & smart token queue handling',
+        'Automated Billing, advance receipts, concession approvals & GST invoicing',
+        'Doctor Business Share, referral commission ledgers & automated calculations',
+        'Multi-tier role-based access control (Reception, Lab, Doctor, Admin)',
+        'Standardized clinical reference ranges with abnormal value alerts',
+        'Daily cash register, collection audits & department revenue reports',
+        'High-performance desktop architecture engineered with Flutter & PostgreSQL',
+        'Comprehensive patient visit histories & archival for clinical continuity',
+        'Official Healthcare Technology Partner: Rainbow Medinova Diagnostic Services'
+      ],
+      previewMedia: {
+        type: 'image',
+        src: '/Gallery/parikshan_dashboard.jpg',
+        title: 'Parikshan Diagnostic Management Dashboard'
+      },
+      images: [
+        '/Gallery/parikshan_dashboard.jpg'
+      ],
+      actions: [
+        {
+          label: 'Request Live Demo',
+          type: 'route',
+          to: '/contact',
+          isPrimary: true
+        },
+        {
+          label: 'Healthcare Consultation',
+          type: 'route',
+          to: '/contact',
+          isPrimary: false
+        }
+      ]
+    },
+    {
       id: 'geopunch',
       name: 'GeoPunch — Smart Geo-Fencing Attendance System',
+      partnerBadge: '⚡ SaaS Workforce Automation',
       tagline: 'Accurate. Secure. Location-Verified Attendance for Modern Workforces.',
+      logo: '/Gallery/GeoPunch.png',
       shortDesc: 'GeoPunch is a SaaS-based attendance and workforce management system that uses advanced geo-fencing technology to ensure employees can mark attendance only from approved locations.',
       fullDesc: 'Designed for organizations with field staff, remote teams, and multi-site operations, GeoPunch eliminates proxy attendance and provides real-time visibility into workforce activity. It gives managers total control over where and when work begins, ensuring accountability and streamlining payroll processing.',
       features: [
@@ -55,6 +106,11 @@ const Product = () => {
         'Works on Android, iOS & Web',
         'Easy deployment — no extra hardware required'
       ],
+      previewMedia: {
+        type: 'video',
+        src: 'https://www.youtube.com/embed/JpO2kFFgqFQ',
+        title: 'GeoPunch Demo Video'
+      },
       images: [
         '/App1.jpeg',
         '/App2.jpeg',
@@ -70,10 +126,21 @@ const Product = () => {
         '/web2.jpeg',
         '/web4.jpeg'
       ],
-      links: {
-        try: 'https://geopuncheistatech.netlify.app/',
-        install: 'https://play.google.com/store/apps/details?id=com.eistatech.geopunch'
-      }
+      actions: [
+        {
+          label: 'Try Now',
+          type: 'external',
+          url: 'https://geopuncheistatech.netlify.app/',
+          confirmMessage: 'You are being redirected to the GeoPunch website. Do you want to continue?',
+          isPrimary: true
+        },
+        {
+          label: 'Install App',
+          type: 'external',
+          url: 'https://play.google.com/store/apps/details?id=com.eistatech.geopunch',
+          isPrimary: false
+        }
+      ]
     }
   ];
 
@@ -113,11 +180,29 @@ const Product = () => {
           <div key={product.id} className="product-card fade-in-up animate">
             <div className="product-card-content">
               <div className="product-info-left">
+                {product.partnerBadge && (
+                  <div className="product-partner-pill">
+                    <span className="partner-pulse-dot"></span>
+                    <span>{product.partnerBadge}</span>
+                  </div>
+                )}
                 <div className="product-item-header">
-                  <img src="/Gallery/GeoPunch.png" alt="GeoPunch Logo" className="product-item-logo" />
+                  <img src={product.logo} alt={`${product.name} Logo`} className="product-item-logo" />
                   <h2 className="product-item-name">{product.name}</h2>
                 </div>
                 <p className="product-item-tagline">{product.tagline}</p>
+
+                {product.stats && (
+                  <div className="product-quick-stats">
+                    {product.stats.map((st, idx) => (
+                      <div key={idx} className="product-stat-chip">
+                        <span className="stat-chip-label">{st.label}:</span>
+                        <strong className="stat-chip-val">{st.value}</strong>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
                 <div className="product-short-description">
                   <p>{product.shortDesc}</p>
                 </div>
@@ -127,7 +212,7 @@ const Product = () => {
                     <p className="product-full-description">{product.fullDesc}</p>
                     <div className="product-features-video-section">
                       <div className="product-features-box">
-                        <h3>Key Features</h3>
+                        <h3>Key Modules & Enterprise Capabilities</h3>
                         <ul className="product-features-list">
                           {product.features.map((feature, index) => (
                             <li key={index}>{feature}</li>
@@ -135,24 +220,39 @@ const Product = () => {
                         </ul>
                       </div>
                       <div className="product-video-frame">
-                        <iframe
-                          width="100%"
-                          height="100%"
-                          src="https://www.youtube.com/embed/JpO2kFFgqFQ"
-                          title="GeoPunch Demo Video"
-                          frameBorder="0"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                          allowFullScreen
-                        ></iframe>
+                        {product.previewMedia?.type === 'video' ? (
+                          <iframe
+                            width="100%"
+                            height="100%"
+                            src={product.previewMedia.src}
+                            title={product.previewMedia.title || "Product Demo"}
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowFullScreen
+                          ></iframe>
+                        ) : (
+                          <div 
+                            className="product-preview-image-wrapper"
+                            onClick={() => setLightboxData({ isOpen: true, productId: product.id, imageIndex: 0 })}
+                            title="Click to zoom preview"
+                          >
+                            <img 
+                              src={product.previewMedia?.src || product.images[0]} 
+                              alt={product.previewMedia?.title || product.name} 
+                              className="product-preview-cover" 
+                            />
+                            <div className="preview-overlay-tag">🔍 Click to Expand Live Preview</div>
+                          </div>
+                        )}
                       </div>
                     </div>
                     {/* App Screenshots Gallery */}
                     {product.images && product.images.length > 0 && (
                       <div className="product-gallery-section">
-                        <h3>App Screenshots</h3>
+                        <h3>System & Dashboard Preview</h3>
                         <div className="product-gallery-grid">
                           {(showAllImages[product.id] ? product.images : product.images.slice(0, 4)).map((imgSrc, index) => {
-                            const isWeb = imgSrc.toLowerCase().includes('web');
+                            const isWeb = imgSrc.toLowerCase().includes('web') || imgSrc.toLowerCase().includes('parikshan') || imgSrc.toLowerCase().includes('dashboard');
                             return (
                               <div
                                 key={index}
@@ -194,23 +294,35 @@ const Product = () => {
                     className="view-more-btn"
                     onClick={() => toggleExpand(product.id)}
                   >
-                    {expandedProducts[product.id] ? 'View Less' : 'View More Details'}
+                    {expandedProducts[product.id] ? 'View Less' : 'View Full Specifications'}
                   </button>
                   <div className="action-links">
-                    <a
-                      href={product.links.try}
-                      className="btn btn-primary"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => {
-                        if (!window.confirm("You are being redirected to the GeoPunch website. Do you want to continue?")) {
-                          e.preventDefault();
-                        }
-                      }}
-                    >
-                      Try Now
-                    </a>
-                    <a href={product.links.install} className="btn btn-secondary">Install</a>
+                    {product.actions.map((act, idx) => (
+                      act.type === 'route' ? (
+                        <Link
+                          key={idx}
+                          to={act.to}
+                          className={`btn ${act.isPrimary ? 'btn-primary' : 'btn-secondary'}`}
+                        >
+                          {act.label}
+                        </Link>
+                      ) : (
+                        <a
+                          key={idx}
+                          href={act.url}
+                          className={`btn ${act.isPrimary ? 'btn-primary' : 'btn-secondary'}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => {
+                            if (act.confirmMessage && !window.confirm(act.confirmMessage)) {
+                              e.preventDefault();
+                            }
+                          }}
+                        >
+                          {act.label}
+                        </a>
+                      )
+                    ))}
                   </div>
                 </div>
               </div>

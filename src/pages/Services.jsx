@@ -25,7 +25,17 @@ const Services = () => {
           </div>
 
           <div className="services-grid">
-            
+            <div className="service-card fade-in-up featured-healthcare-service">
+              <div className="service-icon">🏥</div>
+              <h3>Healthcare IT & Hospital Software (HMS / LIS)</h3>
+              <p>Specialized clinical software engineering for hospitals, pathology labs, and diagnostic chains. Creators of the Parikshan platform powering Rainbow Medinova Diagnostic Services.</p>
+              <ul className="service-features">
+                <li>Pathology & Lab Information Systems (LIMS)</li>
+                <li>Radiology Reporting & Medical Imaging Workflows</li>
+                <li>NABH-Compliant Patient Billing & EMR</li>
+                <li>Doctor Commission & Referral Accounting</li>
+              </ul>
+            </div>
 
             <div className="service-card fade-in-up">
               <div className="service-icon">🌐</div>

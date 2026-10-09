@@ -37,9 +37,13 @@ const Home = () => {
         <div className="container">
           <div className="hero-content fade-in-up">
             <div className="badge-wrapper">
+              <div className="new-launch-badge healthcare-badge" onClick={() => navigate('/product')}>
+                <span className="badge-pulse pulse-emerald"></span>
+                🏥 Strategic Partnership: Rainbow Medinova Diagnostic Center Powered by Parikshan HMS!
+              </div>
               <div className="new-launch-badge school-badge" onClick={() => navigate('/services')}>
                 <span className="badge-pulse pulse-gold"></span>
-                🎓 Achievement: IoT & Robotics STEM Subject Introduced in Schools!
+                🎓 Achievement: IoT & Robotics STEM Subject in Schools!
               </div>
               <div className="new-launch-badge" onClick={() => navigate('/product')}>
                 <span className="badge-pulse"></span>
@@ -47,11 +51,36 @@ const Home = () => {
               </div>
             </div>
             <h1>EISTATECH PVT. LTD. <br /> IoT, Automation & AI Solutions</h1>
-            <p>Eistatech Private Limited delivers cutting-edge smart home automation,
+            <p>Eistatech Private Limited delivers enterprise software like Parikshan HMS & Geopunch, smart home automation,
 IoT systems, AI-based solutions, and hands-on IoT & Robotics education in schools across India.</p>
             <div className="hero-buttons">
               <button className="btn btn-primary" onClick={() => navigate('/services')}>Get Started</button>
               <button className="btn btn-secondary" onClick={() => navigate('/about')}>Learn More</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Strategic Partners & Trusted Clients Ribbon */}
+      <section className="partners-strip-section">
+        <div className="container">
+          <div className="partners-strip-wrapper fade-in-up">
+            <span className="partners-strip-label">STRATEGIC PARTNERS & CLIENTS:</span>
+            <div className="partners-list">
+              <div className="partner-item active-partner" onClick={() => navigate('/product')}>
+                <span className="partner-icon">🏥</span>
+                <div className="partner-details">
+                  <strong>Rainbow Medinova Diagnostic Services</strong>
+                  <small>Official Healthcare IT Partner · Parikshan HMS</small>
+                </div>
+              </div>
+              <div className="partner-item" onClick={() => navigate('/services')}>
+                <span className="partner-icon">🎓</span>
+                <div className="partner-details">
+                  <strong>Partner Schools & STEM Academies</strong>
+                  <small>Academic IoT & Robotics Curriculum</small>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -130,6 +159,47 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                 </button>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Healthcare Enterprise Solution - Parikshan */}
+      <section className="featured-product parikshan-featured-section section">
+        <div className="container">
+          <div className="product-showcase-card parikshan-showcase-card">
+             <div className="product-info">
+               <div className="product-label healthcare-badge-label">
+                 🏥 Healthcare Enterprise Suite
+               </div>
+               <h2>Parikshan: Hospital & Diagnostic Management ERP</h2>
+               <p>
+                 Engineered to power <strong>Rainbow Medinova Diagnostic Services</strong>. An all-in-one clinical ERP unifying high-volume pathology testing, barcode sample workflows, radiology reporting, automated billing, and referral accounting with zero errors.
+               </p>
+               <ul className="product-highlights">
+                 <li>✓ End-to-end Pathology LIMS & Sample Barcode Tracking</li>
+                 <li>✓ Radiology & Multi-Modality Findings Reporting</li>
+                 <li>✓ Instant NABH-Standard PDF Reports & Patient Histories</li>
+                 <li>✓ Automated Billing, Concessions & Doctor Share Accounting</li>
+               </ul>
+               <div className="dual-action-buttons">
+                 <button className="btn btn-primary pulse-btn" onClick={() => navigate('/product')}>
+                   Explore Parikshan HMS
+                 </button>
+                 <button className="btn btn-secondary-dark" onClick={() => navigate('/contact')}>
+                   Request System Demo
+                 </button>
+               </div>
+             </div>
+             <div className="product-visual">
+               <div className="enterprise-preview-wrapper" onClick={() => navigate('/product')}>
+                 <div className="enterprise-preview-frame">
+                   <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Diagnostic Management Dashboard" className="enterprise-preview-image" />
+                 </div>
+                 <div className="enterprise-partner-tag">
+                   <span className="live-dot"></span> Live at Rainbow Medinova Diagnostic Center
+                 </div>
+               </div>
+             </div>
           </div>
         </div>
       </section>

@@ -1,9 +1,12 @@
 import { useEffect } from 'react';
+import { useNavigate, Link } from 'react-router-dom';
 import './Portfolio.css';
 
 const Portfolio = () => {
+  const navigate = useNavigate();
+
   useEffect(() => {
-    document.title = 'Portfolio - Eistatech Pvt Ltd';
+    document.title = 'Portfolio & Case Studies | Eistatech — Parikshan HMS & Enterprise IT';
   }, []);
 
   const devices = [
@@ -57,8 +60,6 @@ const Portfolio = () => {
       name: 'Manufacturing Process Optimization',
       description: 'Implemented AI-driven process optimization for a leading automotive manufacturer, resulting in 35% efficiency improvement and 25% cost reduction.',
       technologies: ['Python', 'TensorFlow', 'IoT', 'PLC'],
-      // link: '#',
-      // github: 'https://github.com/omshrikhande/manufacturing-opt',
       category: 'Industrial'
     },
     {
@@ -67,17 +68,15 @@ const Portfolio = () => {
       description: 'Developed an automated warehouse management system with real-time inventory tracking, predictive ordering, and robotic fulfillment.',
       technologies: ['React', 'Node.js', 'MongoDB', 'IoT'],
       link: '#',
-      github: 'https://github.com/omshrikhande/smart-warehouse',
       category: 'Logistics'
     },
     {
       id: 3,
-      name: 'Healthcare Automation Platform',
-      description: 'Created an integrated healthcare automation platform for patient monitoring, appointment scheduling, and medical record management.',
-      technologies: ['React', 'Python', 'PostgreSQL', 'AI'],
-      link: '#',
-      github: 'https://github.com/omshrikhande/healthcare-automation',
-      category: 'Healthcare'
+      name: 'Rainbow Medinova Diagnostic Center — Parikshan HMS',
+      description: 'Developed and deployed "Parikshan", an enterprise Hospital & Diagnostic Management Suite for Rainbow Medinova Diagnostic Services. Seamlessly manages high-volume pathology, radiology reporting, patient billing, doctor referrals, and cash registers.',
+      technologies: ['Flutter Desktop', 'PostgreSQL', 'LIMS Workflows', 'PDF Reporting', 'Role-based Access'],
+      link: '/product',
+      category: 'Healthcare & Diagnostic ERP'
     },
     {
       id: 4,
@@ -172,6 +171,88 @@ const Portfolio = () => {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Enterprise Case Study: Rainbow Medinova Diagnostic Center */}
+      <section className="healthcare-case-section section">
+        <div className="container">
+          <div className="section-header fade-in-up text-center">
+            <span className="section-badge-emerald">🏥 Strategic Healthcare Case Study</span>
+            <h2>Rainbow Medinova Diagnostic Center — Parikshan HMS</h2>
+            <p>End-to-end digital transformation for high-volume pathology, radiology & multi-department clinical billing</p>
+          </div>
+
+          <div className="healthcare-case-card fade-in-up">
+            <div className="case-card-visual" onClick={() => navigate('/product')}>
+              <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Healthcare ERP Dashboard" className="case-dashboard-img" />
+              <div className="case-live-pill">
+                <span className="live-dot"></span> Live in Production · Rainbow Medinova Center
+              </div>
+            </div>
+
+            <div className="case-card-body">
+              <div className="case-meta-header">
+                <span className="client-badge">Client: Rainbow Medinova Diagnostic Services</span>
+                <span className="product-badge">Software: Parikshan HMS</span>
+              </div>
+              <h3>Empowering Clinical Diagnostics with High-Speed Precision</h3>
+              <p>
+                Rainbow Medinova Diagnostic Center required a modern, reliable, and error-free hospital management platform capable of processing hundreds of pathology investigations, imaging studies, and fast-paced counter billings daily.
+              </p>
+
+              <div className="case-deliverables">
+                <div className="deliverable-item">
+                  <span className="deliv-icon">🧪</span>
+                  <div>
+                    <strong>Pathology LIMS Automation:</strong> Automated test normal ranges, delta checking, barcode specimen routing, and instant verification.
+                  </div>
+                </div>
+                <div className="deliverable-item">
+                  <span className="deliv-icon">🩻</span>
+                  <div>
+                    <strong>Radiology Report Templating:</strong> Structured findings and digital signatures ready for immediate print and archival.
+                  </div>
+                </div>
+                <div className="deliverable-item">
+                  <span className="deliv-icon">💳</span>
+                  <div>
+                    <strong>Audit-Proof Billing:</strong> Instant concession validations, multi-counter cash registers, and daily closing ledgers.
+                  </div>
+                </div>
+                <div className="deliverable-item">
+                  <span className="deliv-icon">👨‍⚕️</span>
+                  <div>
+                    <strong>Doctor Referral Analytics:</strong> Automated commission calculation and transparent doctor ledger auditing.
+                  </div>
+                </div>
+              </div>
+
+              <div className="case-metrics-bar">
+                <div className="case-metric">
+                  <strong>60% Faster</strong>
+                  <span>Patient Registration & Token Queuing</span>
+                </div>
+                <div className="case-metric">
+                  <strong>100k+</strong>
+                  <span>Diagnostic Tests Successfully Processed</span>
+                </div>
+                <div className="case-metric">
+                  <strong>100%</strong>
+                  <span>Billing & Daily Cash Audit Precision</span>
+                </div>
+              </div>
+
+              <div className="case-actions">
+                <button className="btn btn-primary" onClick={() => navigate('/product')}>
+                  Explore Parikshan Specifications
+                </button>
+                <button className="btn btn-secondary-dark" onClick={() => navigate('/contact')}>
+                  Discuss Your Hospital IT Needs
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </section>

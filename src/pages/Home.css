@@ -248,6 +248,17 @@
   border-color: #ffb400;
 }
 
+.new-launch-badge.healthcare-badge {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #6ee7b7;
+}
+
+.new-launch-badge.healthcare-badge:hover {
+  background: rgba(16, 185, 129, 0.3);
+  border-color: #10b981;
+}
+
 .badge-pulse {
   display: inline-block;
   width: 8px;
@@ -794,5 +805,158 @@
 
   .school-stem-info h2 {
     font-size: 1.9rem;
+  }
+}
+
+/* Strategic Partners & Clients Ribbon */
+.partners-strip-section {
+  background: rgba(15, 23, 42, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.2rem 0;
+  position: relative;
+  z-index: 5;
+}
+
+.partners-strip-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.partners-strip-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.partners-list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.partner-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 18px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.partner-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(56, 189, 248, 0.4);
+  transform: translateY(-2px);
+}
+
+.partner-item.active-partner {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.partner-icon {
+  font-size: 1.3rem;
+}
+
+.partner-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.partner-details strong {
+  font-size: 0.95rem;
+  color: #f8fafc;
+}
+
+.partner-details small {
+  font-size: 0.75rem;
+  color: #38bdf8;
+  font-weight: 500;
+}
+
+/* Parikshan Showcase Custom Styles */
+.parikshan-showcase-card {
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  box-shadow: 0 20px 45px rgba(16, 185, 129, 0.15);
+  background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.1), rgba(15, 23, 42, 0.9) 60%);
+}
+
+.healthcare-badge-label {
+  display: inline-block;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #ffffff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.2rem;
+}
+
+.dual-action-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.enterprise-preview-wrapper {
+  position: relative;
+  cursor: pointer;
+  width: 100%;
+  max-width: 520px;
+  transition: transform 0.4s ease;
+}
+
+.enterprise-preview-wrapper:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.enterprise-preview-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: #0f172a;
+}
+
+.enterprise-preview-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.enterprise-partner-tag {
+  position: absolute;
+  bottom: -14px;
+  right: 20px;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #a7f3d0;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .partners-strip-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
