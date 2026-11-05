@@ -19,18 +19,18 @@ const Team = () => {
       name: 'K.D Tiwari',
       role: 'CEO & Founder',
       image: kuldeepImg,
-      imgStyle: { objectPosition: '50% 35%' },
+      imgStyle: { objectPosition: 'center' },
       bio: 'Visionary leader with 2+ years in tech innovation. Expert in strategic planning and business development.',
       skills: ['Leadership', 'Strategy', 'Business Development'],
-      linkedin: 'www.linkedin.com/in/kuldeep-tiwari-959a3028a',
+      linkedin: 'https://www.linkedin.com/in/kuldeep-tiwari-959a3028a',
       email: 'kdkuldeeptiwari26@gmail.com'
     },
     {
       id: 2,
       name: 'Om Shrikhande',
-      role: 'Lead Software Developer',
+      role: 'Chief Technology Offcie(CTO)',
       image: omImg,
-      bio: 'Full-stack developer specializing in automation solutions. Passionate about creating scalable and efficient software systems.',
+      bio: 'Leading technological innovation, product development, and digital transformation',
       skills: ['React', 'Node.js', 'Python', 'AI/ML'],
       Github: 'omshrikhande.netlify.app',
       email: 'omshrikhande73@gmail.com'
@@ -38,9 +38,9 @@ const Team = () => {
     {
       id: 3,
       name: 'Atharva',
-      role: 'Content & Marketing Specialist',
+      role: 'Chief Financial Officer(CFO)',
       image: atharvaImg,
-      bio: 'Creative professional focused on brand storytelling and digital marketing. Expert in content strategy and user engagement.',
+      bio: 'Driving financial strategy, budgeting, and sustainable business growth.',
       skills: ['Content Creation', 'Digital Marketing', 'SEO', 'Branding'],
       linkedin: 'https://carbona1.github.io/personalbranding/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcAOpJMZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadq8gXdcOCQx1zS74N_CoKYtRVEgewCBcH0gQErzX5NrxJ9XETSg6E6MWQvXg_aem_8n7zWSrN1-JWd50Qc_rfpw',
       email: 'atharva.chavhan1@gmail.com'
