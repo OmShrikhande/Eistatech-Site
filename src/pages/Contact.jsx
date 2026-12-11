@@ -143,14 +143,14 @@ const Contact = () => {
                 <div className="info-icon">📍</div>
                 <div className="info-content">
                   <h3>Registered Location</h3>
-                  <p>37, Gorle layout Gopal Nagar Near Bhageshree Bar<br />Nagpur, Maharashtra, India 440022</p>
+                  <p>52HQ+PQ4, Katol Rd, Vrindavan Colony,<br />Nagpur, Maharashtra, India 440013</p>
                 </div>
               </div>
               <div className="info-item">
                 <div className="info-icon">🕐</div>
                 <div className="info-content">
                   <h3>Business Hours</h3>
-                  <p>Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM - 4:00 PM</p>
+                  <p>Monday - Friday: 10:00 AM - 6:00 PM<br />Saturday: 10:00 AM - 4:00 PM</p>
                 </div>
               </div>
             </div>
