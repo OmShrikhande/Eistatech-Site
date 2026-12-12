@@ -1,55 +1,49 @@
-import { useEffect } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Portfolio.css';
 
 const Portfolio = () => {
-  const navigate = useNavigate();
-
-  useEffect(() => {
-    document.title = 'Portfolio & Case Studies | Eistatech — Parikshan HMS & Enterprise IT';
-  }, []);
-
   const devices = [
     {
       id: 1,
       name: 'Smart IoT Hub',
       description: 'A centralized IoT device management platform that connects and controls multiple smart devices. Features real-time monitoring, automated controls, and energy optimization.',
-      image: 'https://via.placeholder.com/300x200/007bff/ffffff?text=Smart+IoT+Hub',
+      image: '/devices/smart-iot-hub.svg',
       category: 'IoT'
     },
     {
       id: 2,
       name: 'Industrial Automation Controller',
       description: 'Advanced PLC-based controller for manufacturing processes. Includes predictive maintenance, quality control, and production optimization features.',
-      image: 'https://via.placeholder.com/300x200/28a745/ffffff?text=Automation+Controller',
+      image: '/devices/industrial-controller.svg',
       category: 'Industrial'
     },
     {
       id: 3,
       name: 'AI-Powered Analytics Dashboard',
       description: 'Intelligent dashboard that analyzes business data using machine learning algorithms. Provides actionable insights and predictive analytics.',
-      image: 'https://via.placeholder.com/300x200/ffc107/000000?text=Analytics+Dashboard',
+      image: '/devices/ai-analytics.svg',
       category: 'Analytics'
     },
     {
       id: 4,
       name: 'Robotic Process Automation Suite',
       description: 'Comprehensive RPA solution that automates repetitive business processes. Includes workflow designer, bot management, and performance monitoring.',
-      image: 'https://via.placeholder.com/300x200/dc3545/ffffff?text=RPA+Suite',
+      image: '/devices/rpa-suite.svg',
       category: 'Automation'
     },
     {
       id: 5,
       name: 'Smart Building Management System',
       description: 'Integrated system for managing building operations including HVAC, lighting, security, and energy consumption optimization.',
-      image: 'https://via.placeholder.com/300x200/6f42c1/ffffff?text=Smart+Building',
+      image: '/devices/smart-building.svg',
       category: 'IoT'
     },
     {
       id: 6,
       name: 'Predictive Maintenance Platform',
       description: 'AI-driven platform that predicts equipment failures before they occur, reducing downtime and maintenance costs.',
-      image: 'https://via.placeholder.com/300x200/20c997/ffffff?text=Predictive+Maintenance',
+      image: '/devices/predictive-maintenance.svg',
       category: 'Analytics'
     }
   ];
@@ -112,7 +106,7 @@ const Portfolio = () => {
       id: 1,
       title: 'In-School IoT & Robotics Subject Integration',
       subtitle: 'Regular Academic Subject Program',
-      description: 'EISTATECH officially partnered with schools to introduce IoT & Robotics as an embedded academic subject, training hundreds of students in microcontrollers, sensors, and coding.',
+      description: 'Eistatech officially partnered with schools to introduce IoT & Robotics as an embedded academic subject, training hundreds of students in microcontrollers, sensors, and coding.',
       image: '/Gallery/school_robotics.png',
       tags: ['Arduino', 'ESP32', 'Sensors', 'Curriculum Integration'],
       highlights: ['Over 500+ Students Enrolled', 'Hands-on Classroom Labs', 'Grade-wise Syllabus']
@@ -130,11 +124,12 @@ const Portfolio = () => {
 
   return (
     <div className="portfolio">
+      <SEO pageKey="portfolio" />
       <section className="portfolio-hero parallax-bg">
         <div className="container">
           <div className="hero-content fade-in-up">
-            <h1>Our Portfolio</h1>
-            <p className="hero-subtitle">Showcasing innovation through technology, automation, and school STEM education</p>
+            <h1>Portfolio &amp; Case Studies</h1>
+            <p className="hero-subtitle">Enterprise Healthcare ERP (Parikshan HMS), Industrial IoT Automation &amp; School STEM Robotics Implementations</p>
           </div>
         </div>
       </section>
@@ -152,7 +147,7 @@ const Portfolio = () => {
             {schoolStemProjects.map((item) => (
               <div key={item.id} className="school-portfolio-card fade-in-up">
                 <div className="school-card-visual">
-                  <img src={item.image} alt={item.title} />
+                  <img src={item.image} alt={item.title} loading="lazy" />
                   <span className="card-badge">{item.subtitle}</span>
                 </div>
                 <div className="school-card-content">
@@ -185,12 +180,12 @@ const Portfolio = () => {
           </div>
 
           <div className="healthcare-case-card fade-in-up">
-            <div className="case-card-visual" onClick={() => navigate('/product')}>
-              <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Healthcare ERP Dashboard" className="case-dashboard-img" />
+            <Link to="/product" className="case-card-visual">
+              <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Healthcare ERP Dashboard at Rainbow Medinova Diagnostic Center" className="case-dashboard-img" loading="lazy" />
               <div className="case-live-pill">
                 <span className="live-dot"></span> Live in Production · Rainbow Medinova Center
               </div>
-            </div>
+            </Link>
 
             <div className="case-card-body">
               <div className="case-meta-header">
@@ -245,12 +240,12 @@ const Portfolio = () => {
               </div>
 
               <div className="case-actions">
-                <button className="btn btn-primary" onClick={() => navigate('/product')}>
+                <Link to="/product" className="btn btn-primary">
                   Explore Parikshan Specifications
-                </button>
-                <button className="btn btn-secondary-dark" onClick={() => navigate('/contact')}>
+                </Link>
+                <Link to="/contact" className="btn btn-secondary-dark">
                   Discuss Your Hospital IT Needs
-                </button>
+                </Link>
               </div>
             </div>
           </div>
@@ -267,7 +262,7 @@ const Portfolio = () => {
             {devices.map(device => (
               <div key={device.id} className="device-card fade-in-up">
                 <div className="device-image">
-                  <img src={device.image} alt={device.name} />
+                  <img src={device.image} alt={`${device.name} — Eistatech ${device.category} Solution`} loading="lazy" />
                   <div className="device-category">{device.category}</div>
                 </div>
                 <div className="device-content">
@@ -332,8 +327,8 @@ const Portfolio = () => {
       <section className="portfolio-cta section">
         <div className="container text-center">
           <h2>Ready to Start Your Project?</h2>
-          <p>Let's discuss how we can help bring your automation vision to life.</p>
-          <button className="btn btn-primary">Get In Touch</button>
+          <p>Let's discuss how we can help bring your software, IoT, or automation vision to life.</p>
+          <Link to="/contact" className="btn btn-primary">Get In Touch</Link>
         </div>
       </section>
     </div>

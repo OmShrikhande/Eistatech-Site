@@ -1,10 +1,10 @@
 import { useEffect, useState, useRef } from 'react';
 import emailjs from 'emailjs-com';
+import SEO from '../components/SEO';
 import './Contact.css';
 
 const Contact = () => {
   useEffect(() => {
-    document.title = 'Contact Us - EISTATECH';
     emailjs.init('Im_R2DL7YUIGuXvfb');
   }, []);
 
@@ -111,11 +111,12 @@ const Contact = () => {
 
   return (
     <div className="contact">
+      <SEO pageKey="contact" />
       <section className="contact-hero parallax-bg">
         <div className="container">
           <div className="hero-content fade-in-up">
-            <h1>Get In Touch</h1>
-            <p className="hero-subtitle">Connect with Eistatech Private Limited for innovative solutions</p>
+            <h1>Contact Eistatech Pvt. Ltd.</h1>
+            <p className="hero-subtitle">Connect with our Nagpur team for Parikshan HMS demos, GeoPunch onboarding, School Robotics Labs &amp; custom AI/IoT projects</p>
           </div>
         </div>
       </section>
@@ -274,19 +275,19 @@ const Contact = () => {
           <div className="faq-grid">
             <div className="faq-item fade-in-up">
               <h3>What is the typical response time?</h3>
-              <p>We typically respond to inquiries within 24-48 business hours. For urgent matters, please mention it in your message.</p>
+              <p>We typically respond to software, IoT, Parikshan HMS, and school robotics lab inquiries within 24-48 business hours. For urgent matters, please mention it in your message.</p>
             </div>
             <div className="faq-item fade-in-up">
               <h3>Do you provide free consultations?</h3>
-              <p>Yes! We offer a free 30-minute consultation to discuss your project requirements and how we can help.</p>
+              <p>Yes! We offer a free 30-minute consultation to discuss your project requirements, live product demos, and how Eistatech can help.</p>
             </div>
             <div className="faq-item fade-in-up">
               <h3>What if I have questions before contacting?</h3>
-              <p>Feel free to reach out via email or phone. Our team is always happy to discuss your needs and answer any questions.</p>
+              <p>Feel free to reach out via email at eistatechofficial@gmail.com or phone at +91 70589 72300. Our team is always happy to discuss your needs and answer any questions.</p>
             </div>
             <div className="faq-item fade-in-up">
               <h3>Can I schedule a call directly?</h3>
-              <p>Absolutely! After submitting the form, our team will contact you to schedule a convenient time for a discussion.</p>
+              <p>Absolutely! After submitting the form, our team will contact you to schedule a convenient time for a demo or consultation call.</p>
             </div>
           </div>
         </div>

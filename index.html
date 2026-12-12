@@ -1,47 +1,94 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="UTF-8" />
 
   <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="48x48" href="/Logo.png" />
+  <link rel="apple-touch-icon" href="/Logo.png" />
+  <link rel="icon" href="/favicon.ico" />
 
-  <link rel="icon" type="image/png" sizes="48x48" href="/Logo.png">
-  <link rel="icon" href="/favicon.ico">
-
-  <!-- Viewport -->
+  <!-- Viewport & Theme -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#001c3d" />
 
-  <!-- SEO Title -->
-  <title>Eistatech Pvt Ltd | Creators of Parikshan HMS, Geopunch & Enterprise Tech</title>
+  <!-- SEO Title & Canonical -->
+  <title>Eistatech Pvt. Ltd. | Parikshan HMS, GeoPunch, IoT &amp; AI Solutions India</title>
+  <link rel="canonical" href="https://eistatech.in/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
   <!-- SEO Meta Tags -->
   <meta name="description"
-    content="Eistatech Private Limited builds cutting-edge enterprise software including Parikshan Hospital & Diagnostic Management ERP (partnered with Rainbow Medinova Diagnostic Services), Geopunch Workforce Attendance, Smart IoT, and AI automation." />
+    content="Eistatech Private Limited builds Parikshan Hospital & Diagnostic Management ERP (LIMS/HMS), GeoPunch geo-fencing attendance SaaS, IoT & AI automation, and School Robotics STEM labs in Nagpur, India." />
   <meta name="keywords"
-    content="Hospital Management Software, Parikshan HMS, Rainbow Medinova Diagnostic Center, Diagnostic Lab Software, Pathology LIMS Software, GeoPunch Attendance, Smart IoT Automation, AI Software Company India" />
+    content="Eistatech Private Limited, Parikshan HMS, Hospital Management Software India, Diagnostic Lab Software, Pathology LIMS Software, GeoPunch Attendance App, IoT Automation Company Nagpur, AI Solutions India, School IoT Robotics STEM Lab" />
   <meta name="author" content="Eistatech Private Limited" />
 
-  <!-- Open Graph (VERY IMPORTANT for link preview) -->
-  <meta property="og:title" content="Eistatech Pvt Ltd | Parikshan HMS, Geopunch & AI Solutions" />
-  <meta property="og:description"
-    content="Creators of Parikshan Hospital & Diagnostic Management Suite (powered for Rainbow Medinova Diagnostic Services) and Geopunch Workforce Management." />
-  <meta property="og:image" content="https://eistatech.in/Logo.jpeg" />
-  <meta property="og:url" content="https://eistatech.in" />
+  <!-- Local SEO (Nagpur, Maharashtra, India) -->
+  <meta name="geo.region" content="IN-MH" />
+  <meta name="geo.placename" content="Nagpur" />
+  <meta name="geo.position" content="21.1458;79.0882" />
+  <meta name="ICBM" content="21.1458, 79.0882" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Eistatech Private Limited" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:type" content="website" />
+  <meta property="og:title" content="Eistatech Pvt. Ltd. | Parikshan HMS, GeoPunch, IoT &amp; AI Solutions India" />
+  <meta property="og:description"
+    content="Eistatech Private Limited builds Parikshan Hospital & Diagnostic Management ERP (LIMS/HMS), GeoPunch geo-fencing attendance SaaS, IoT & AI automation, and School Robotics STEM labs in Nagpur, India." />
+  <meta property="og:url" content="https://eistatech.in/" />
+  <meta property="og:image" content="https://eistatech.in/Logo.jpeg" />
+  <meta property="og:image:alt" content="Eistatech Private Limited - Enterprise Software, IoT, AI & Robotics" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Eistatech Pvt. Ltd. | Parikshan HMS, GeoPunch, IoT &amp; AI Solutions India" />
+  <meta name="twitter:description"
+    content="Enterprise software engineering company delivering Parikshan HMS, GeoPunch attendance SaaS, IoT automation, AI/ML solutions, and school robotics STEM labs." />
+  <meta name="twitter:image" content="https://eistatech.in/Logo.jpeg" />
 
   <!-- Schema.org Structured Data for SEO -->
-  <script type="application/ld+json">
+  <script id="seo-jsonld" type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Eistatech Private Limited",
-    "url": "https://eistatech.in",
-    "logo": "https://eistatech.in/Logo.jpeg",
-    "description": "Enterprise software engineering company delivering Parikshan Hospital & Diagnostic Management System, GeoPunch Workforce Tracking, IoT automation and AI solutions.",
-    "sameAs": [
-      "https://www.linkedin.com/company/eistatech",
-      "https://www.instagram.com/eista_tech"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://eistatech.in/#organization",
+        "name": "Eistatech Private Limited",
+        "alternateName": ["Eistatech Pvt. Ltd.", "Eistatech", "Eistatech Pvt Ltd"],
+        "url": "https://eistatech.in",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://eistatech.in/Logo.jpeg"
+        },
+        "image": "https://eistatech.in/Logo.jpeg",
+        "email": "eistatechofficial@gmail.com",
+        "telephone": "+91-70589-72300",
+        "foundingDate": "2025",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "52HQ+PQ4, Katol Rd, Vrindavan Colony",
+          "addressLocality": "Nagpur",
+          "addressRegion": "Maharashtra",
+          "postalCode": "440013",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/eistatech",
+          "https://www.instagram.com/eista_tech"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://eistatech.in/#website",
+        "url": "https://eistatech.in",
+        "name": "Eistatech Private Limited",
+        "publisher": { "@id": "https://eistatech.in/#organization" },
+        "inLanguage": "en-IN"
+      }
     ]
   }
   </script>
@@ -56,6 +103,19 @@
 
 <body>
   <div id="root"></div>
+  <noscript>
+    <h1>Eistatech Private Limited — Enterprise Software, IoT, AI &amp; Robotics Solutions</h1>
+    <p>Creators of Parikshan Hospital &amp; Diagnostic Management ERP (LIMS/HMS) for Rainbow Medinova Diagnostic Services, GeoPunch Geo-Fencing Employee Attendance SaaS, and School IoT &amp; Robotics STEM Curriculum Labs in Nagpur, Maharashtra, India.</p>
+    <nav>
+      <a href="/">Home</a> |
+      <a href="/product">Products</a> |
+      <a href="/services">Services</a> |
+      <a href="/portfolio">Portfolio</a> |
+      <a href="/about">About Us</a> |
+      <a href="/team">Team</a> |
+      <a href="/contact">Contact</a>
+    </nav>
+  </noscript>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

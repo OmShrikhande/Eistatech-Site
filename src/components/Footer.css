@@ -1,12 +1,23 @@
 .footer {
   background-color: #001c3d;
   color: #ffffff;
-  padding: 1.2rem 0 0.8rem;
+  padding: 2rem 0 1rem;
   margin-top: auto;
 }
 
 .footer-content p, .footer-content .contact-info p {
   color: #ffffff;
+  font-size: 0.92rem;
+  margin-bottom: 0.35rem;
+}
+
+.footer-content .contact-info a:hover {
+  color: #ffb400;
+}
+
+.footer-address {
+  color: #cbd5e1 !important;
+  font-size: 0.85rem !important;
 }
 
 .footer-container {
@@ -17,7 +28,7 @@
   align-items: flex-start;
   padding: 0 20px;
   flex-wrap: wrap;
-  gap: 1.5rem;
+  gap: 2rem;
 }
 
 .footer-brand-wrap {
@@ -59,10 +70,37 @@
   margin: 0;
 }
 
+.footer-nav {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-nav-col h4,
 .footer-links h4 {
   color: #ffb400;
   margin-bottom: 0.75rem;
   font-size: 1rem;
+}
+
+.footer-nav-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav-col li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-nav-col a {
+  color: #e2e8f0;
+  font-size: 0.92rem;
+  transition: color 0.25s ease;
+}
+
+.footer-nav-col a:hover {
+  color: #ffb400;
 }
 
 .social-links {

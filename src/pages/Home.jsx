@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Home.css';
 
 const Home = () => {
-  const navigate = useNavigate();
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const [activeStemMedia, setActiveStemMedia] = useState('video');
 
@@ -13,16 +13,13 @@ const Home = () => {
     // '/Gallery/animal.mp4'
   ];
 
-  useEffect(() => {
-    document.title = 'Eistatech Pvt Ltd - Innovative IoT, AI & Automation Solutions';
-  }, []);
-
   const handleVideoEnd = () => {
     setCurrentVideoIndex((prevIndex) => (prevIndex + 1) % videos.length);
   };
 
   return (
     <div className="home">
+      <SEO pageKey="home" />
       <section className="hero">
         <video 
           key={videos[currentVideoIndex]}
@@ -37,25 +34,24 @@ const Home = () => {
         <div className="container">
           <div className="hero-content fade-in-up">
             <div className="badge-wrapper">
-              <div className="new-launch-badge healthcare-badge" onClick={() => navigate('/product')}>
+              <Link to="/product" className="new-launch-badge healthcare-badge">
                 <span className="badge-pulse pulse-emerald"></span>
                 🏥 Strategic Partnership: Rainbow Medinova Diagnostic Center Powered by Parikshan HMS!
-              </div>
-              <div className="new-launch-badge school-badge" onClick={() => navigate('/services')}>
+              </Link>
+              <Link to="/services" className="new-launch-badge school-badge">
                 <span className="badge-pulse pulse-gold"></span>
                 🎓 Achievement: IoT & Robotics STEM Subject in Schools!
-              </div>
-              <div className="new-launch-badge" onClick={() => navigate('/product')}>
+              </Link>
+              <Link to="/product" className="new-launch-badge">
                 <span className="badge-pulse"></span>
                 ✨ New: Geopunch is Live!
-              </div>
+              </Link>
             </div>
-            <h1>EISTATECH PVT. LTD. <br /> IoT, Automation & AI Solutions</h1>
-            <p>Eistatech Private Limited delivers enterprise software like Parikshan HMS & Geopunch, smart home automation,
-IoT systems, AI-based solutions, and hands-on IoT & Robotics education in schools across India.</p>
+            <h1>Eistatech Pvt. Ltd. <br /> Enterprise Software, IoT, AI &amp; Automation Solutions</h1>
+            <p>Eistatech Private Limited builds enterprise software including Parikshan Hospital &amp; Diagnostic Management ERP (HMS &amp; LIMS), GeoPunch geo-fencing attendance SaaS, smart IoT automation, AI/ML solutions, and hands-on School IoT &amp; Robotics STEM education across India.</p>
             <div className="hero-buttons">
-              <button className="btn btn-primary" onClick={() => navigate('/services')}>Get Started</button>
-              <button className="btn btn-secondary" onClick={() => navigate('/about')}>Learn More</button>
+              <Link to="/services" className="btn btn-primary">Explore Services</Link>
+              <Link to="/product" className="btn btn-secondary">View Products</Link>
             </div>
           </div>
         </div>
@@ -67,20 +63,20 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
           <div className="partners-strip-wrapper fade-in-up">
             <span className="partners-strip-label">STRATEGIC PARTNERS & CLIENTS:</span>
             <div className="partners-list">
-              <div className="partner-item active-partner" onClick={() => navigate('/product')}>
+              <Link to="/product" className="partner-item active-partner">
                 <span className="partner-icon">🏥</span>
                 <div className="partner-details">
                   <strong>Rainbow Medinova Diagnostic Services</strong>
                   <small>Official Healthcare IT Partner · Parikshan HMS</small>
                 </div>
-              </div>
-              <div className="partner-item" onClick={() => navigate('/services')}>
+              </Link>
+              <Link to="/services" className="partner-item">
                 <span className="partner-icon">🎓</span>
                 <div className="partner-details">
                   <strong>Partner Schools & STEM Academies</strong>
                   <small>Academic IoT & Robotics Curriculum</small>
                 </div>
-              </div>
+              </Link>
             </div>
           </div>
         </div>
@@ -129,7 +125,7 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                 </div>
               ) : (
                 <div className="stem-image-frame">
-                  <img src="/Gallery/school_robotics.png" alt="School Students Learning IoT & Robotics" className="stem-image" />
+                  <img src="/Gallery/school_robotics.png" alt="School students building IoT and robotics STEM projects with Eistatech kits" className="stem-image" loading="lazy" />
                   <div className="stem-floating-badge">
                     <span className="stem-icon">⚡</span> In-School Practical Curriculum
                   </div>
@@ -148,9 +144,9 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                 <li>🏆 <strong>Future Tech Leaders:</strong> Preparing school students for national STEM and innovation expos.</li>
               </ul>
               <div className="school-actions">
-                <button className="btn btn-primary" onClick={() => navigate('/services')}>
+                <Link to="/services" className="btn btn-primary">
                   <strong>View Training Program</strong>
-                </button>
+                </Link>
                 <button
                   className="btn btn-secondary-dark"
                   onClick={() => setActiveStemMedia(activeStemMedia === 'video' ? 'photo' : 'video')}
@@ -182,23 +178,23 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                  <li>✓ Automated Billing, Concessions & Doctor Share Accounting</li>
                </ul>
                <div className="dual-action-buttons">
-                 <button className="btn btn-primary pulse-btn" onClick={() => navigate('/product')}>
+                 <Link to="/product" className="btn btn-primary pulse-btn">
                    Explore Parikshan HMS
-                 </button>
-                 <button className="btn btn-secondary-dark" onClick={() => navigate('/contact')}>
+                 </Link>
+                 <Link to="/contact" className="btn btn-secondary-dark">
                    Request System Demo
-                 </button>
+                 </Link>
                </div>
              </div>
              <div className="product-visual">
-               <div className="enterprise-preview-wrapper" onClick={() => navigate('/product')}>
+               <Link to="/product" className="enterprise-preview-wrapper">
                  <div className="enterprise-preview-frame">
-                   <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Diagnostic Management Dashboard" className="enterprise-preview-image" />
+                   <img src="/Gallery/parikshan_dashboard.jpg" alt="Parikshan Hospital and Diagnostic Management ERP Dashboard for Rainbow Medinova" className="enterprise-preview-image" loading="lazy" />
                  </div>
                  <div className="enterprise-partner-tag">
                    <span className="live-dot"></span> Live at Rainbow Medinova Diagnostic Center
                  </div>
-               </div>
+               </Link>
              </div>
           </div>
         </div>
@@ -217,15 +213,15 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
                  <li>✓ Automated Attendance Records</li>
                  <li>✓ Performance Analytics</li>
                </ul>
-               <button className="btn btn-primary pulse-btn" onClick={() => navigate('/product')}>
+               <Link to="/product" className="btn btn-primary pulse-btn">
                  Discover Geopunch
-               </button>
+               </Link>
              </div>
              <div className="product-visual">
                <div className="floating-mockup">
                  <div className="mockup-frame">
                    <div className="mockup-screen">
-                     <img src="/App1.jpeg" alt="Geopunch App Interface" className="mockup-image" />
+                     <img src="/App1.jpeg" alt="GeoPunch Geo-Fencing Employee Attendance Mobile App Interface" className="mockup-image" loading="lazy" />
                    </div>
                  </div>
                </div>
@@ -236,7 +232,7 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
 
       <section className="features section">
         <div className="container">
-          <h2 className="text-center">Why Choose EISTATECH?</h2>
+          <h2 className="text-center">Why Choose Eistatech?</h2>
           <div className="features-grid">
             <div className="feature fade-in-up">
               <div className="feature-icon">🚀</div>
@@ -260,8 +256,8 @@ IoT systems, AI-based solutions, and hands-on IoT & Robotics education in school
       <section className="cta-section section">
           <div className="container text-center">
           <h2>Ready to Automate Your Future?</h2>
-          <p>Join hundreds of businesses and institutions that have transformed with EISTATECH.</p>
-          <button className="btn btn-primary" onClick={() => navigate('/contact')}>Contact Us Today</button>
+          <p>Join hundreds of businesses, diagnostic centers, and schools that have transformed with Eistatech Private Limited.</p>
+          <Link to="/contact" className="btn btn-primary">Contact Us Today</Link>
         </div>
       </section>
 

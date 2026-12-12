@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect x="190" y="75" width="220" height="200" rx="8" fill="#0f172a" stroke="#c4b5fd" stroke-width="3"/>
+  <rect x="215" y="100" width="40" height="35" rx="4" fill="#a78bfa"/>
+  <rect x="280" y="100" width="40" height="35" rx="4" fill="#38bdf8"/>
+  <rect x="345" y="100" width="40" height="35" rx="4" fill="#a78bfa"/>
+  <rect x="215" y="155" width="40" height="35" rx="4" fill="#34d399"/>
+  <rect x="280" y="155" width="40" height="35" rx="4" fill="#a78bfa"/>
+  <rect x="345" y="155" width="40" height="35" rx="4" fill="#fbbf24"/>
+  <rect x="275" y="215" width="50" height="60" rx="4" fill="#7c3aed"/>
+  <text x="300" y="330" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Smart Building Management</text>
+  <text x="300" y="358" text-anchor="middle" fill="#ddd6fe" font-family="Arial, sans-serif" font-size="14">HVAC, Security &amp; Energy Optimization</text>
+</svg>

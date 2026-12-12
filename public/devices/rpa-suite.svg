@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect x="135" y="120" width="95" height="95" rx="14" fill="#0f172a" stroke="#fca5a5" stroke-width="3"/>
+  <rect x="253" y="120" width="95" height="95" rx="14" fill="#0f172a" stroke="#fca5a5" stroke-width="3"/>
+  <rect x="370" y="120" width="95" height="95" rx="14" fill="#0f172a" stroke="#fca5a5" stroke-width="3"/>
+  <path d="M230 168 L253 168 M348 168 L370 168" stroke="#fecaca" stroke-width="4"/>
+  <circle cx="182" cy="167" r="20" fill="#ef4444"/>
+  <circle cx="300" cy="167" r="20" fill="#fbbf24"/>
+  <circle cx="417" cy="167" r="20" fill="#34d399"/>
+  <text x="300" y="325" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Robotic Process Automation</text>
+  <text x="300" y="355" text-anchor="middle" fill="#fecaca" font-family="Arial, sans-serif" font-size="14">Automated Enterprise Workflows &amp; Bots</text>
+</svg>

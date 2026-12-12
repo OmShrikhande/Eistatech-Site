@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="170" r="85" fill="#0f172a" stroke="#5eead4" stroke-width="4"/>
+  <path d="M235 170 L265 170 L282 125 L305 210 L328 150 L345 170 L365 170" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="325" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Predictive Maintenance AI</text>
+  <text x="300" y="355" text-anchor="middle" fill="#99f6e4" font-family="Arial, sans-serif" font-size="14">Zero-Downtime Equipment Telemetry</text>
+</svg>

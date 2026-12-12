@@ -1,38 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eistatech.in/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/Logo.jpeg</image:loc>
+      <image:title>Eistatech Private Limited Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/parikshan_dashboard.jpg</image:loc>
+      <image:title>Parikshan Hospital &amp; Diagnostic Management ERP Dashboard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/school_robotics.png</image:loc>
+      <image:title>Eistatech School IoT &amp; Robotics STEM Classroom Training</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://eistatech.in/product</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://eistatech.in/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/parikshan_dashboard.jpg</image:loc>
+      <image:title>Parikshan HMS &amp; LIMS Dashboard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/GeoPunch.png</image:loc>
+      <image:title>GeoPunch Geo-Fencing Attendance App</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://eistatech.in/services</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/school_robotics.png</image:loc>
+      <image:title>School IoT and Robotics Lab Setup</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://eistatech.in/portfolio</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/Gallery/school_iot_lab.png</image:loc>
+      <image:title>Eistatech Student STEM IoT Hardware Kits</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eistatech.in/about</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://eistatech.in/team</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://eistatech.in/contact</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>

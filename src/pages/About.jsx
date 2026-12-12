@@ -1,18 +1,16 @@
-import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './About.css';
 
 const About = () => {
-  useEffect(() => {
-    document.title = 'About Us - Eistatech Pvt Ltd';
-  }, []);
-
   return (
     <div className="about">
+      <SEO pageKey="about" />
       <section className="about-hero parallax-bg">
         <div className="container">
           <div className="hero-content fade-in-up">
-            <h1>About EISTATECH PVT. LTD.</h1>
-            <p className="hero-subtitle">Pioneering IoT, AI/ML & Automation Solutions</p>
+            <h1>About Eistatech Pvt. Ltd.</h1>
+            <p className="hero-subtitle">Pioneering Enterprise Software, Healthcare HMS, IoT, AI/ML &amp; Automation Solutions from Nagpur, India</p>
           </div>
         </div>
       </section>
@@ -39,8 +37,8 @@ const About = () => {
           <h2 className="text-center">Our Story</h2>
           <div className="story-content">
             <div className="story-text fade-in-up">
-              <p>Founded in 2025, EISTATECH emerged from a vision to bridge the gap between traditional industries and cutting-edge technology. Our founders, recognizing the transformative power of automation, set out to create solutions that would not just improve efficiency but redefine how businesses operate.</p>
-              <p>Starting with a small team of passionate engineers and innovators, we've grown into a dynamic startup that combines deep technical expertise with creative problem-solving. Our journey has been marked by continuous learning, adaptation, and a relentless commitment to excellence.</p>
+              <p>Founded in 2025 in Nagpur, Maharashtra, Eistatech Private Limited emerged from a vision to bridge the gap between traditional industries and cutting-edge technology. From <Link to="/product">Parikshan Hospital &amp; Diagnostic Management ERP</Link> and <Link to="/product">GeoPunch workforce attendance software</Link> to <Link to="/services">IoT, AI automation, and School Robotics STEM labs</Link>, our solutions redefine how organizations operate.</p>
+              <p>Starting with a focused team of engineers and innovators, we&apos;ve grown into an enterprise-ready technology company combining deep software engineering, embedded hardware, and artificial intelligence with a commitment to measurable excellence.</p>
             </div>
             <div className="story-stats fade-in-up">
               <div className="stat-item">
@@ -103,7 +101,7 @@ const About = () => {
               <div className="timeline-dot"></div>
               <div className="timeline-content">
                 <h3>2025 – Foundation & Expansion</h3>
-                <p>EISTATECH was established to build smart automation solutions, expanding into large-scale development, IoT Bus Tracking systems, and AI/ML integration.</p>
+                <p>Eistatech was established to build smart automation solutions, expanding into large-scale development, IoT Bus Tracking systems, and AI/ML integration.</p>
               </div>
             </div>
             <div className="timeline-item fade-in-up">

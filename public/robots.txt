@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eistatech.in/sitemap.xml

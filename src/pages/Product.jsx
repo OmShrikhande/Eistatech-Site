@@ -1,16 +1,12 @@
-import { useEffect, useState, useRef } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Product.css';
 
 const Product = () => {
-  const [expandedProducts, setExpandedProducts] = useState({});
+  const [expandedProducts, setExpandedProducts] = useState({ parikshan: true, geopunch: true });
   const [showAllImages, setShowAllImages] = useState({});
   const [lightboxData, setLightboxData] = useState({ isOpen: false, productId: null, imageIndex: 0 });
-
-
-  useEffect(() => {
-    document.title = 'Our Products | EISTATECH — Parikshan HMS & GeoPunch';
-  }, []);
 
   const toggleExpand = (id) => {
     setExpandedProducts(prev => ({
@@ -166,11 +162,12 @@ const Product = () => {
 
   return (
     <div className="product-page">
+      <SEO pageKey="product" />
       <section className="product-hero hero-gradient">
         <div className="container">
           <div className="hero-content fade-in-up animate">
-            <h1 className="hero-product-title">Our Products</h1>
-            <p className="hero-product-subtitle">Innovative software solutions designed to simplify operations and improve productivity</p>
+            <h1 className="hero-product-title">Enterprise Software Products — Parikshan HMS &amp; GeoPunch</h1>
+            <p className="hero-product-subtitle">Scalable Healthcare ERP (Pathology LIMS &amp; Radiology HMS) and Geo-Fencing Workforce Attendance SaaS engineered by Eistatech</p>
           </div>
         </div>
       </section>

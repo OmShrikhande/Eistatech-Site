@@ -1,18 +1,16 @@
-import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Services.css';
-import { useNavigate } from 'react-router-dom';
+
 const Services = () => {
-  useEffect(() => {
-    document.title = 'Services - Eistatech Pvt Ltd';
-  }, []);
-  const navigate = useNavigate();
   return (
     <div className="services">
+      <SEO pageKey="services" />
       <section className="services-hero parallax-bg">
         <div className="container">
           <div className="hero-content fade-in-up">
-            <h1>Our Services</h1>
-            <p className="hero-subtitle">Industry-focused training and smart technology solutions in AI, IoT, and Automation for students, institutions, and businesses.</p>
+            <h1>Enterprise IT, Healthcare HMS, IoT, AI &amp; School Robotics Services</h1>
+            <p className="hero-subtitle">Industry-focused School STEM Robotics Labs and smart technology solutions in Healthcare Software, AI/ML, Drones, IoT, and Automation.</p>
           </div>
         </div>
       </section>
@@ -84,7 +82,7 @@ const Services = () => {
             </div>
 
             <div className="service-card fade-in-up">
-              <div className="service-icon">🛡️</div>
+              <div className="service-icon">🤖</div>
               <h3>Machine Learning Solution</h3>
               <p>We create smart machine learning solutions that power automation, prediction, and data-driven growth. From model development to deployment, we help businesses unlock the true value of their data.</p>
               <ul className="service-features">
@@ -95,7 +93,7 @@ const Services = () => {
             </div>
 
             <div className="service-card fade-in-up">
-              <div className="service-icon">🛡️</div>
+              <div className="service-icon">🚁</div>
               <h3>Drone Development</h3>
               <p>We design and develop intelligent drone solutions by integrating Machine Learning, AI, IoT, and embedded systems. From prototype development to real-world applications, our drones are built for automation, data collection, surveillance, and smart decision-making.</p>
               <ul className="service-features">
@@ -205,9 +203,9 @@ const Services = () => {
                     </div>
                   </div>
                 </div>
-                <button className="btn btn-primary" onClick={() => navigate('/contact')}>
-                  Schedule School Demo & Lab Setup
-                </button>
+                <Link to="/contact" className="btn btn-primary">
+                  Schedule School Demo &amp; Lab Setup
+                </Link>
               </div>
             </div>
           </div>
@@ -245,8 +243,8 @@ const Services = () => {
       <section className="services-cta section">
         <div className="container text-center">
           <h2>Ready to Automate Your Success?</h2>
-          <p>Let's discuss how our solutions can transform your business operations.</p>
-          <button className="btn btn-primary" onClick={() => navigate('/contact')}>Get Started</button>
+          <p>Let's discuss how Eistatech&apos;s software, IoT, AI, and STEM lab solutions can transform your organization.</p>
+          <Link to="/contact" className="btn btn-primary">Get Started</Link>
         </div>
       </section>
     </div>

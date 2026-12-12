@@ -1,18 +1,11 @@
-import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Team.css';
 import kuldeepImg from '../assets/Kuldeep.png';
 import atharvaImg from '../assets/Atharva.png';
 import omImg from '../assets/om.png';
 
-
-
 const Team = () => {
-  const [selectedImage, setSelectedImage] = useState(null);
-
-  useEffect(() => {
-    document.title = 'Team - Eistatech Pvt Ltd';
-  }, []);
-
   const teamMembers = [
     {
       id: 1,
@@ -22,40 +15,42 @@ const Team = () => {
       imgStyle: { objectPosition: 'center' },
       bio: 'Visionary leader with 2+ years in tech innovation. Expert in strategic planning and business development.',
       skills: ['Leadership', 'Strategy', 'Business Development'],
-      linkedin: 'https://www.linkedin.com/in/kuldeep-tiwari-959a3028a',
+      website: 'https://www.linkedin.com/in/kuldeep-tiwari-959a3028a',
+      websiteTitle: 'LinkedIn',
       email: 'kdkuldeeptiwari26@gmail.com'
     },
     {
       id: 2,
       name: 'Om Shrikhande',
-      role: 'Chief Technology Offcie(CTO)',
+      role: 'Chief Technology Officer (CTO)',
       image: omImg,
-      bio: 'Leading technological innovation, product development, and digital transformation',
+      bio: 'Leading technological innovation, product development, and digital transformation.',
       skills: ['React', 'Node.js', 'Python', 'AI/ML'],
-      Github: 'omshrikhande.netlify.app',
+      website: 'https://omshrikhande.netlify.app',
+      websiteTitle: 'Portfolio',
       email: 'omshrikhande73@gmail.com'
     },
     {
       id: 3,
       name: 'Atharva',
-      role: 'Chief Financial Officer(CFO)',
+      role: 'Chief Financial Officer (CFO)',
       image: atharvaImg,
       bio: 'Driving financial strategy, budgeting, and sustainable business growth.',
       skills: ['Content Creation', 'Digital Marketing', 'SEO', 'Branding'],
-      linkedin: 'https://carbona1.github.io/personalbranding/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcAOpJMZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadq8gXdcOCQx1zS74N_CoKYtRVEgewCBcH0gQErzX5NrxJ9XETSg6E6MWQvXg_aem_8n7zWSrN1-JWd50Qc_rfpw',
+      website: 'https://carbona1.github.io/personalbranding/',
+      websiteTitle: 'Profile',
       email: 'atharva.chavhan1@gmail.com'
     },
-
-
   ];
 
   return (
     <div className="team">
+      <SEO pageKey="team" />
       <section className="team-hero parallax-bg">
         <div className="container">
           <div className="hero-content fade-in-up">
-            <h1>Meet Our Team</h1>
-            <p className="hero-subtitle">Passionate innovators driving the future of automation</p>
+            <h1>Meet Our Leadership Team</h1>
+            <p className="hero-subtitle">Passionate innovators driving enterprise software, IoT, AI, and STEM automation at Eistatech</p>
           </div>
         </div>
       </section>
@@ -64,20 +59,34 @@ const Team = () => {
         <div className="container">
           <div className="section-intro fade-in-up">
             <h2>Our Expert Team</h2>
-            <p>A diverse group of talented professionals united by a shared passion for innovation and excellence in automation technology.</p>
+            <p>A diverse group of talented professionals united by a shared passion for innovation and excellence in software, IoT, and automation technology.</p>
           </div>
 
           <div className="team-grid">
             {teamMembers.map(member => (
               <div key={member.id} className="team-member-card fade-in-up">
                 <div className="member-image">
-                  <img src={member.image} alt={member.name} style={member.imgStyle || {}} />
+                  <img src={member.image} alt={`${member.name} — ${member.role} at Eistatech`} style={member.imgStyle || {}} loading="lazy" />
                   <div className="member-overlay">
                     <div className="member-links">
-                      <a href={member.linkedin} className="social-link" title="LinkedIn">
-                        <span>💼</span>
-                      </a>
-                      <a href={`mailto:${member.email}`} className="social-link" title="Email">
+                      {member.website && (
+                        <a
+                          href={member.website}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="social-link"
+                          title={member.websiteTitle || 'Profile'}
+                          aria-label={`${member.name} ${member.websiteTitle || 'Profile'}`}
+                        >
+                          <span>💼</span>
+                        </a>
+                      )}
+                      <a
+                        href={`mailto:${member.email}`}
+                        className="social-link"
+                        title="Email"
+                        aria-label={`Email ${member.name}`}
+                      >
                         <span>✉️</span>
                       </a>
                     </div>
@@ -106,7 +115,7 @@ const Team = () => {
             <div className="culture-item fade-in-up">
               <div className="culture-icon">🚀</div>
               <h3>Innovation First</h3>
-              <p>We encourage creative thinking and bold ideas that push the boundaries of what's possible in automation.</p>
+              <p>We encourage creative thinking and bold ideas that push the boundaries of what&apos;s possible in automation.</p>
             </div>
             <div className="culture-item fade-in-up">
               <div className="culture-icon">🤝</div>
@@ -130,8 +139,8 @@ const Team = () => {
       <section className="join-us section">
         <div className="container text-center">
           <h2>Join Our Team</h2>
-          <p>Are you passionate about automation and innovation? We'd love to hear from you.</p>
-          <button className="btn btn-primary">View Open Positions</button>
+          <p>Are you passionate about automation, AI, and software innovation? We&apos;d love to hear from you.</p>
+          <Link to="/contact" className="btn btn-primary">Apply or Inquire</Link>
         </div>
       </section>
     </div>
