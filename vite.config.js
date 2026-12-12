@@ -41,6 +41,7 @@ function seoRouteHtmlPlugin() {
           .replace(/<meta name="twitter:title" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:title" content="${escapeAttr(page.title)}" />`)
           .replace(/<meta name="twitter:description"[\s\S]*?content="[^"]*"\s*\/?>/, () => `<meta name="twitter:description" content="${escapeAttr(page.description)}" />`)
           .replace(/<meta name="twitter:image" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:image" content="${escapeAttr(page.ogImage)}" />`)
+          .replace(/<meta name="twitter:image:alt" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:image:alt" content="${escapeAttr(page.ogImageAlt)}" />`)
 
         if (page.schema) {
           html = html.replace(

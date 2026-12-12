@@ -92,13 +92,13 @@ function makeBreadcrumb(items) {
 export const seoPages = {
   home: {
     path: '/',
-    title: 'Eistatech Pvt. Ltd. | Parikshan HMS, GeoPunch, IoT & AI Solutions India',
+    title: 'Eistatech Pvt. Ltd. | Parikshan HMS, GeoPunch & AI',
     description:
-      'Eistatech Private Limited builds Parikshan Hospital & Diagnostic Management ERP (LIMS/HMS), GeoPunch geo-fencing attendance SaaS, IoT & AI automation, and School Robotics STEM labs in Nagpur, India.',
+      'Eistatech Pvt. Ltd. builds Parikshan Hospital ERP, GeoPunch attendance SaaS, IoT automation & School Robotics labs.',
     keywords:
       'Eistatech Private Limited, Eistatech Pvt. Ltd., Parikshan HMS, Hospital Management Software India, Diagnostic Lab Software, Pathology LIMS Software, GeoPunch Attendance App, IoT Automation Company Nagpur, AI Solutions India, School IoT Robotics STEM Lab',
-    ogImage: `${SITE_URL}/Logo.jpeg`,
-    ogImageAlt: 'Eistatech Private Limited - Enterprise Software, IoT, AI & Robotics',
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
+    ogImageAlt: 'Eistatech Pvt. Ltd. — Smart Software, IoT & AI Solutions',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -118,13 +118,13 @@ export const seoPages = {
   },
   product: {
     path: '/product',
-    title: 'Products | Parikshan HMS & LIMS ERP, GeoPunch Attendance App — Eistatech',
+    title: 'Parikshan HMS & GeoPunch Attendance | Eistatech',
     description:
-      'Explore Parikshan Hospital & Diagnostic Management ERP (trusted by Rainbow Medinova Diagnostic Services) and GeoPunch smart geo-fencing GPS employee attendance SaaS by Eistatech.',
+      'Explore Parikshan Hospital & Diagnostic LIMS ERP (Rainbow Medinova partner) and GeoPunch GPS attendance SaaS.',
     keywords:
       'Parikshan HMS, Hospital Management System, Diagnostic Center Software, Pathology LIMS, Radiology Reporting Software, Rainbow Medinova Diagnostic Services, GeoPunch, Geo-fencing Attendance System, GPS Employee Tracking App, Field Force Attendance India',
-    ogImage: `${SITE_URL}/Gallery/parikshan_dashboard.jpg`,
-    ogImageAlt: 'Parikshan Hospital & Diagnostic Management ERP Dashboard',
+    ogImage: `${SITE_URL}/og/og-product.jpg`,
+    ogImageAlt: 'Parikshan HMS & GeoPunch Attendance App by Eistatech Pvt. Ltd.',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -165,13 +165,13 @@ export const seoPages = {
   },
   services: {
     path: '/services',
-    title: 'Services | Healthcare IT, IoT, AI/ML, Drones & School Robotics Labs — Eistatech',
+    title: 'Healthcare IT, IoT, AI & Robotics | Eistatech',
     description:
-      'End-to-end technology services by Eistatech: Healthcare HMS/LIMS development, IoT automation, custom software, AI & ML, cybersecurity, drone engineering, and school IoT & Robotics STEM lab setup.',
+      'Healthcare HMS/LIMS, custom software, AI/ML, drones & School IoT Robotics STEM labs by Eistatech in Nagpur, India.',
     keywords:
       'Healthcare IT Services India, Custom Software Development Nagpur, IoT Integration Company, AI Machine Learning Solutions, Cybersecurity Services, Drone Development India, School Robotics Lab Setup, Arduino ESP32 STEM Curriculum, Industrial Automation Services',
-    ogImage: `${SITE_URL}/Gallery/school_robotics.png`,
-    ogImageAlt: 'Eistatech School IoT & Robotics STEM Lab and Enterprise Services',
+    ogImage: `${SITE_URL}/og/og-services.jpg`,
+    ogImageAlt: 'Healthcare IT, AI, IoT & School Robotics Labs by Eistatech',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -204,13 +204,13 @@ export const seoPages = {
   },
   portfolio: {
     path: '/portfolio',
-    title: 'Portfolio & Case Studies | Rainbow Medinova HMS & School STEM — Eistatech',
+    title: 'Case Studies: Parikshan HMS & STEM | Eistatech',
     description:
-      'View Eistatech case studies and IoT/AI deployments including Parikshan HMS at Rainbow Medinova Diagnostic Center, School IoT & Robotics STEM labs, Smart City, and Industrial Automation.',
+      'See Eistatech deployments: Parikshan HMS at Rainbow Medinova Diagnostic Center & 500+ students in School STEM labs.',
     keywords:
       'Eistatech Portfolio, Rainbow Medinova Diagnostic Center Case Study, Parikshan HMS Deployment, School Robotics STEM Program, Industrial IoT Case Studies, Smart Warehouse Management, Financial RPA, Smart City IoT India',
-    ogImage: `${SITE_URL}/Gallery/school_iot_lab.png`,
-    ogImageAlt: 'Eistatech Portfolio — School IoT Lab & Rainbow Medinova Parikshan HMS',
+    ogImage: `${SITE_URL}/og/og-portfolio.jpg`,
+    ogImageAlt: 'Eistatech Case Studies — Rainbow Medinova HMS & School STEM Impact',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -231,13 +231,13 @@ export const seoPages = {
   },
   about: {
     path: '/about',
-    title: 'About Eistatech Pvt. Ltd. | AI, IoT & Enterprise Software Company Nagpur',
+    title: 'About Eistatech Pvt. Ltd. | Nagpur IT & AI Firm',
     description:
-      'Learn about Eistatech Private Limited, our mission, vision, and journey from IoT prototypes to launching GeoPunch, Parikshan HMS, and school Robotics STEM programs across India.',
+      'Learn how Eistatech Pvt. Ltd. in Nagpur builds enterprise healthcare software, GeoPunch SaaS & School Robotics labs.',
     keywords:
       'About Eistatech Private Limited, Eistatech Nagpur, Indian Tech Startup, IoT AI Automation Company, Parikshan HMS Creators, GeoPunch Founders, STEM Education Company India',
-    ogImage: `${SITE_URL}/Logo.jpeg`,
-    ogImageAlt: 'About Eistatech Private Limited',
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
+    ogImageAlt: 'About Eistatech Pvt. Ltd. — Nagpur, India',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -257,13 +257,13 @@ export const seoPages = {
   },
   team: {
     path: '/team',
-    title: 'Leadership Team | K.D Tiwari, Om Shrikhande & Atharva — Eistatech Pvt. Ltd.',
+    title: 'Leadership Team | Eistatech Pvt. Ltd. Nagpur',
     description:
-      'Meet the leadership team driving Eistatech Private Limited: K.D Tiwari (CEO & Founder), Om Shrikhande (CTO), and Atharva (CFO) building AI, IoT, Healthcare ERP, and STEM innovation.',
+      'Meet Eistatech Pvt. Ltd. leaders K.D Tiwari (CEO), Om Shrikhande (CTO) & Atharva (CFO) driving AI & IoT innovation.',
     keywords:
       'Eistatech Team, K.D Tiwari CEO Eistatech, Kuldeep Tiwari Eistatech, Om Shrikhande CTO, Atharva CFO, Eistatech Leadership Nagpur',
-    ogImage: `${SITE_URL}/Logo.jpeg`,
-    ogImageAlt: 'Eistatech Private Limited Leadership Team',
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
+    ogImageAlt: 'Eistatech Pvt. Ltd. Leadership Team',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -300,13 +300,13 @@ export const seoPages = {
   },
   contact: {
     path: '/contact',
-    title: 'Contact Eistatech Pvt. Ltd. | Nagpur IT, Parikshan HMS Demo & School Robotics Lab',
+    title: 'Contact Eistatech Pvt. Ltd. | Book a Live Demo',
     description:
-      'Contact Eistatech Private Limited in Nagpur, Maharashtra for Parikshan HMS demos, GeoPunch onboarding, custom AI/IoT software development, or school robotics lab setup. Call +91 70589 72300.',
+      'Contact Eistatech Pvt. Ltd. in Nagpur for Parikshan HMS demos, GeoPunch or School Robotics labs. Call +91 70589 72300.',
     keywords:
       'Contact Eistatech, Eistatech Nagpur Address, Parikshan HMS Demo, GeoPunch Support, School Robotics Lab Enquiry, IT Consultancy Nagpur, Katol Road Nagpur Tech Company',
-    ogImage: `${SITE_URL}/Logo.jpeg`,
-    ogImageAlt: 'Contact Eistatech Private Limited in Nagpur',
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
+    ogImageAlt: 'Contact Eistatech Pvt. Ltd. in Nagpur, India',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -367,7 +367,7 @@ export const seoPages = {
     description: 'The requested page could not be found on Eistatech Private Limited.',
     keywords: 'Eistatech, 404',
     robots: 'noindex, follow',
-    ogImage: `${SITE_URL}/Logo.jpeg`,
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
     ogImageAlt: 'Eistatech Private Limited',
     schema: null,
   },

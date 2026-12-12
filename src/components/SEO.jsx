@@ -44,12 +44,16 @@ const SEO = ({ pageKey }) => {
     upsertMeta('property', 'og:description', page.description);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:image', page.ogImage);
+    upsertMeta('property', 'og:image:type', 'image/jpeg');
+    upsertMeta('property', 'og:image:width', '1200');
+    upsertMeta('property', 'og:image:height', '630');
     upsertMeta('property', 'og:image:alt', page.ogImageAlt || SITE_NAME);
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', page.title);
     upsertMeta('name', 'twitter:description', page.description);
     upsertMeta('name', 'twitter:image', page.ogImage);
+    upsertMeta('name', 'twitter:image:alt', page.ogImageAlt || SITE_NAME);
 
     const existingSchema = document.getElementById('seo-jsonld');
     if (page.schema) {
