@@ -16,10 +16,18 @@ const Footer = () => {
               <p className="footer-tagline">Parikshan HMS, GeoPunch, IoT, AI/ML &amp; Automation Solutions.</p>
             </div>
           </div>
-          <div className="contact-info">
-            <p>Email: <a href="mailto:eistatechofficial@gmail.com">eistatechofficial@gmail.com</a></p>
-            <p>Phone: <a href="tel:+917058972300">+91 70589 72300</a></p>
-            <p className="footer-address">Katol Rd, Vrindavan Colony, Nagpur, Maharashtra 440013, India</p>
+          <div className="footer-contact-info">
+            <p>
+              <span>Email:</span>{' '}
+              <a href="mailto:eistatechofficial@gmail.com">eistatechofficial@gmail.com</a>
+            </p>
+            <p>
+              <span>Phone:</span>{' '}
+              <a href="tel:+917058972300">+91 70589 72300</a>
+            </p>
+            <p className="footer-address">
+              52HQ+PQ4, Katol Rd, Vrindavan Colony, Nagpur, Maharashtra 440013, India
+            </p>
           </div>
         </div>
 
@@ -57,6 +65,27 @@ const Footer = () => {
               LinkedIn
             </a>
           </div>
+        </div>
+
+        <div className="footer-map-col">
+          <h4>Our Location</h4>
+          <div className="footer-map-frame">
+            <iframe
+              title="Eistatech Private Limited Nagpur Office Map"
+              src="https://maps.google.com/maps?q=52HQ%2BPQ4%2C%20Katol%20Rd%2C%20Vrindavan%20Colony%2C%20Nagpur%2C%20Maharashtra%20440013&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            ></iframe>
+          </div>
+          <a
+            href="https://maps.google.com/?q=52HQ+PQ4,+Katol+Rd,+Vrindavan+Colony,+Nagpur,+Maharashtra+440013"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-map-link"
+          >
+            Open in Google Maps →
+          </a>
         </div>
       </div>
       <div className="footer-bottom">
