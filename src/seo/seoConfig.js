@@ -149,7 +149,7 @@ export const seoPages = {
           operatingSystem: 'Android, iOS, Web',
           url: `${SITE_URL}/product`,
           image: `${SITE_URL}/Gallery/GeoPunch.png`,
-          downloadUrl: 'https://play.google.com/store/apps/details?id=com.eistatech.geopunch',
+          downloadUrl: 'https://play.google.com/store/apps/details?id=in.geopunch.attendance',
           creator: { '@id': `${SITE_URL}/#organization` },
           description:
             'SaaS geo-fencing attendance and field workforce management app with live selfie verification, offline sync, fake GPS detection, and payroll-ready analytics.',

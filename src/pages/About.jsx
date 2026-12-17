@@ -50,8 +50,8 @@ const About = () => {
                 <div className="stat-label">Team Members</div>
               </div>
               <div className="stat-item">
-                <div className="stat-number">500+</div>
-                <div className="stat-label">Projects Delivered</div>
+                <div className="stat-number">15+</div>
+                <div className="stat-label">Custom Software Projects</div>
               </div>
             </div>
           </div>
