@@ -5,12 +5,37 @@
   box-sizing: border-box;
 }
 
+:root,
+[data-theme='light'] {
+  --site-bg: #f8fafc;
+  --site-surface: #ffffff;
+  --site-muted: #f1f5f9;
+  --site-ink: #0b1528;
+  --site-sub: #475569;
+  --site-border: #e2e8f0;
+  --site-accent: #0a74ee;
+  --site-accent-hover: #0862cc;
+}
+
+[data-theme='dark'] {
+  --site-bg: #050914;
+  --site-surface: #0f172a;
+  --site-muted: #1e293b;
+  --site-ink: #f8fafc;
+  --site-sub: #cbd5e1;
+  --site-border: rgba(148, 163, 184, 0.22);
+  --site-accent: #38bdf8;
+  --site-accent-hover: #0ea5e9;
+}
+
+html,
 body {
   font-family: 'Roboto', sans-serif;
   line-height: 1.6;
-  color: #333;
-  background-color: #fff;
+  color: var(--site-ink);
+  background-color: var(--site-bg);
   overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -37,31 +62,36 @@ button {
 .btn {
   display: inline-block;
   padding: 12px 24px;
-  background-color: #007bff;
+  background-color: #0a74ee;
   color: #fff;
   border: none;
-  border-radius: 5px;
-  font-weight: 500;
+  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
   text-align: center;
 }
 
 .btn:hover {
-  background-color: #0056b3;
+  background-color: #0862cc;
   transform: translateY(-2px);
 }
 
 .btn-primary {
-  background-color: #007bff;
+  background-color: #0a74ee;
+  color: #fff;
 }
 
 .btn-secondary {
-  background-color: #6c757d;
+  background-color: var(--site-muted);
+  color: var(--site-ink);
+  border: 1px solid var(--site-border);
 }
 
 .btn-secondary:hover {
-  background-color: #5a6268;
+  background-color: var(--site-surface);
+  border-color: var(--site-accent);
+  color: var(--site-accent);
 }
 
 .text-center {
@@ -69,7 +99,7 @@ button {
 }
 
 .section {
-  padding: 80px 0;
+  padding: 64px 0;
 }
 
 /* Layout styles */
@@ -83,6 +113,236 @@ main {
   flex: 1;
 }
 
+/* =========================================================
+   Unified Light & Dark Theme Across All Inner Pages
+   ========================================================= */
+.about,
+.portfolio,
+.team,
+.contact,
+.not-found {
+  background-color: var(--site-bg);
+  color: var(--site-ink);
+}
+
+/* Consistent compact headers across About, Portfolio, Team, Contact (replaces old purple 60vh heroes) */
+.about-hero,
+.portfolio-hero,
+.team-hero,
+.contact-hero {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 2.25rem 0 !important;
+  background: var(--site-surface) !important;
+  border-bottom: 1px solid var(--site-border);
+  color: var(--site-ink) !important;
+}
+
+.about-hero::before,
+.portfolio-hero::before,
+.team-hero::before,
+.contact-hero::before {
+  display: none !important;
+}
+
+.about-hero .hero-content,
+.portfolio-hero .hero-content,
+.team-hero .hero-content,
+.contact-hero .hero-content {
+  text-align: left;
+  max-width: 900px;
+  margin: 0;
+}
+
+.about-hero h1,
+.portfolio-hero h1,
+.team-hero h1,
+.contact-hero h1 {
+  font-size: clamp(1.75rem, 2.8vw, 2.25rem) !important;
+  color: var(--site-ink) !important;
+  text-shadow: none !important;
+  margin-bottom: 0.45rem !important;
+}
+
+.about-hero .hero-subtitle,
+.portfolio-hero .hero-subtitle,
+.team-hero .hero-subtitle,
+.contact-hero .hero-subtitle {
+  font-size: 1rem !important;
+  color: var(--site-sub) !important;
+  opacity: 1 !important;
+  font-weight: 400 !important;
+}
+
+/* Consistent Sections & Cards */
+.mission-vision,
+.values,
+.devices-section,
+.school-portfolio-section,
+.healthcare-case-section,
+.team-section,
+.contact-section,
+.portfolio-cta {
+  background: var(--site-bg) !important;
+  border-color: var(--site-border) !important;
+}
+
+.story,
+.timeline,
+.projects-section,
+.culture-section,
+.faq-section {
+  background: var(--site-surface) !important;
+  border-top: 1px solid var(--site-border);
+}
+
+.mv-card,
+.value-card,
+.timeline-content,
+.device-card,
+.project-card,
+.school-portfolio-card,
+.healthcare-case-card,
+.team-member-card,
+.culture-item,
+.contact-form-wrapper,
+.faq-item {
+  background: var(--site-surface) !important;
+  color: var(--site-ink) !important;
+  border: 1px solid var(--site-border) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+}
+
+.contact .contact-info {
+  background: var(--site-surface) !important;
+  color: var(--site-ink) !important;
+  border: 1px solid var(--site-border) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+}
+
+.contact .info-item {
+  border-bottom-color: var(--site-border) !important;
+}
+
+.contact .info-content h3,
+.contact .contact-info h2 {
+  color: var(--site-ink) !important;
+}
+
+.contact .info-content p {
+  color: var(--site-sub) !important;
+}
+
+.contact .info-content a {
+  color: var(--site-accent) !important;
+}
+
+.mv-card h2,
+.value-card h3,
+.timeline-content h3,
+.device-content h3,
+.project-header h3,
+.member-content h3,
+.culture-item h3 {
+  color: var(--site-accent) !important;
+}
+
+.section-header h2,
+.section-intro h2,
+.story h2,
+.values h2,
+.timeline h2,
+.culture-section h2,
+.portfolio-cta h2,
+.contact-form-wrapper h2,
+.faq-section h2,
+.faq-item h3,
+.school-card-content h3,
+.case-card-body h3,
+.case-metric strong {
+  color: var(--site-ink) !important;
+}
+
+.mv-card p,
+.story-text p,
+.value-card p,
+.timeline-content p,
+.section-header p,
+.section-intro p,
+.device-content p,
+.project-card p,
+.school-card-content p,
+.case-card-body p,
+.deliverable-item,
+.case-metric span,
+.portfolio-cta p,
+.member-role,
+.member-bio,
+.culture-item p,
+.faq-item p,
+.form-group label {
+  color: var(--site-sub) !important;
+}
+
+.tech-tag,
+.skill-tag,
+.case-metrics-bar {
+  background: var(--site-muted) !important;
+  color: var(--site-ink) !important;
+  border-color: var(--site-border) !important;
+}
+
+[data-theme='dark'] .highlight-chip,
+[data-theme='dark'] .client-badge,
+[data-theme='dark'] .product-badge {
+  background: var(--site-muted) !important;
+  border-color: var(--site-border) !important;
+  color: var(--site-accent) !important;
+}
+
+.about .stat-item {
+  background: var(--site-muted) !important;
+  color: var(--site-ink) !important;
+  border: 1px solid var(--site-border) !important;
+}
+
+.about .stat-number {
+  color: var(--site-accent) !important;
+}
+
+.about .stat-label {
+  color: var(--site-sub) !important;
+}
+
+.portfolio-stats,
+.join-us {
+  background: var(--site-surface) !important;
+  color: var(--site-ink) !important;
+  border-top: 1px solid var(--site-border) !important;
+  border-bottom: 1px solid var(--site-border) !important;
+}
+
+.portfolio-stats .stat-number {
+  color: var(--site-accent) !important;
+}
+
+.portfolio-stats .stat-label,
+.join-us p {
+  color: var(--site-sub) !important;
+}
+
+.join-us h2 {
+  color: var(--site-ink) !important;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background-color: var(--site-bg) !important;
+  border-color: var(--site-border) !important;
+  color: var(--site-ink) !important;
+}
+
 /* Animations */
 @keyframes fadeInUp {
   from {
@@ -94,12 +354,6 @@ main {
     transform: translateY(0);
   }
 }
-
-/* Do not apply the animation globally — page-level CSS toggles
-   visibility by adding the `animate` class. This avoids conflicts
-   where a finished animation would revert elements back to
-   their initial (hidden) state. */
-
 
 .fade-in-up.animate {
   animation: fadeInUp 0.8s ease-out forwards;
