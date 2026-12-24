@@ -1,9 +1,68 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import './Team.css';
-import kuldeepImg from '../assets/Kuldeep.png';
-import atharvaImg from '../assets/Atharva.png';
-import omImg from '../assets/om.png';
+import kuldeepImg from '../assets/kuldeep-studio.jpg';
+import omImg from '../assets/om-studio.jpg';
+import atharvaImg from '../assets/atharva-studio.jpg';
+
+const CULTURE_PILLARS = [
+  {
+    num: '01',
+    title: 'Production Over Prototypes',
+    image: '/projects/parikshan_hms.png',
+    imageAlt: 'Parikshan HMS production enterprise healthcare dashboard built by Eistatech',
+    description:
+      'We do not stop at slide decks or lab demos. Every platform — from clinical LIMS to AI camera pipelines — is engineered for 99.9% uptime, data integrity, and real daily traffic.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+      </svg>
+    ),
+  },
+  {
+    num: '02',
+    title: 'Hardware-to-Cloud Ownership',
+    image: '/projects/NAZAR_%20Smart%20Visual%20Analytics%20for%20Cities.png',
+    imageAlt: 'Embedded AI hardware enclosure and visual analytics architecture engineered in-house',
+    description:
+      'Embedded firmware, mobile apps, PostgreSQL backends, and cloud dashboards are built in-house under one team — eliminating multi-vendor handoffs and slow issue resolution.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <rect x="9" y="9" width="6" height="6" />
+        <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+      </svg>
+    ),
+  },
+  {
+    num: '03',
+    title: 'Field-First Engineering',
+    image: '/Gallery/image2.jpeg',
+    imageAlt: 'Eistatech engineer testing live IoT sensors and software dashboards in the field',
+    description:
+      'Our engineers shadow pathology technicians, fleet coordinators, hotel front desks, and classroom teachers directly so software adapts to real operational speed.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 3" />
+      </svg>
+    ),
+  },
+  {
+    num: '04',
+    title: 'Building Builders Through STEM',
+    image: '/Gallery/school_robotics.png',
+    imageAlt: 'Students building IoT robotics projects in an Eistatech School STEM Lab',
+    description:
+      'We translate industrial IoT, microcontrollers, and robotics stacks into structured school curricula — equipping 500+ students with practical engineering habits early.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M22 10l-10-5L2 10l10 5 10-5z" />
+        <path d="M6 12v5c3 3 9 3 12 0v-5" />
+      </svg>
+    ),
+  },
+];
 
 const Team = () => {
   const teamMembers = [
@@ -11,96 +70,134 @@ const Team = () => {
       id: 1,
       name: 'K.D Tiwari',
       role: 'CEO & Founder',
+      companyTitle: 'Eistatech Private Limited',
       image: kuldeepImg,
-      imgStyle: { objectPosition: 'center' },
-      bio: 'Visionary leader with 2+ years in tech innovation. Expert in strategic planning and business development.',
-      skills: ['Leadership', 'Strategy', 'Business Development'],
       website: 'https://portfolio-x5gb.vercel.app/',
-      websiteTitle: 'Portfolio',
-      email: 'kdkuldeeptiwari26@gmail.com'
+      websiteTitle: 'Executive Profile',
+      email: 'kdkuldeeptiwari26@gmail.com',
     },
     {
       id: 2,
       name: 'Om Shrikhande',
       role: 'Chief Technology Officer (CTO)',
+      companyTitle: 'Eistatech Private Limited',
       image: omImg,
-      bio: 'Leading technological innovation, product development, and digital transformation.',
-      skills: ['React', 'Node.js', 'Python', 'AI/ML'],
       website: 'https://omshrikhande.netlify.app',
-      websiteTitle: 'Portfolio',
-      email: 'omshrikhande73@gmail.com'
+      websiteTitle: 'Executive Profile',
+      email: 'omshrikhande73@gmail.com',
     },
     {
       id: 3,
       name: 'Atharva',
       role: 'Chief Financial Officer (CFO)',
+      companyTitle: 'Eistatech Private Limited',
       image: atharvaImg,
-      bio: 'Driving financial strategy, budgeting, and sustainable business growth.',
-      skills: ['Content Creation', 'Digital Marketing', 'SEO', 'Branding'],
       website: 'https://carbona1.github.io/personalbranding/',
-      websiteTitle: 'Profile',
-      email: 'atharva.chavhan1@gmail.com'
+      websiteTitle: 'Executive Profile',
+      email: 'atharva.chavhan1@gmail.com',
     },
   ];
 
   return (
     <div className="team">
       <SEO pageKey="team" />
-      <section className="team-hero parallax-bg">
+
+      {/* Compact Consistent Top Bar */}
+      <section className="team-compact-header">
         <div className="container">
-          <div className="hero-content fade-in-up">
-            <h1>Meet Our Leadership Team</h1>
-            <p className="hero-subtitle">Passionate innovators driving enterprise software, IoT, AI, and STEM automation at Eistatech</p>
+          <div className="team-header-inner">
+            <div>
+              <h1>Leadership Team</h1>
+              <p>The executive leadership guiding engineering, operations, and growth at Eistatech Private Limited.</p>
+            </div>
+            <Link to="/partners" className="btn btn-primary team-header-btn">
+              Partner or Invest
+            </Link>
           </div>
         </div>
       </section>
 
-      <section className="team-section section">
+      {/* Executive Team Cards */}
+      <section className="team-section">
         <div className="container">
-          <div className="section-intro fade-in-up">
-            <h2>Our Expert Team</h2>
-            <p>A diverse group of talented professionals united by a shared passion for innovation and excellence in software, IoT, and automation technology.</p>
-          </div>
-
           <div className="team-grid">
-            {teamMembers.map(member => (
-              <div key={member.id} className="team-member-card fade-in-up">
+            {teamMembers.map((member) => (
+              <article key={member.id} className="team-member-card fade-in-up animate">
                 <div className="member-image">
-                  <img src={member.image} alt={`${member.name} — ${member.role} at Eistatech`} style={member.imgStyle || {}} loading="lazy" />
-                  <div className="member-overlay">
-                    <div className="member-links">
-                      {member.website && (
-                        <a
-                          href={member.website}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="social-link"
-                          title={member.websiteTitle || 'Profile'}
-                          aria-label={`${member.name} ${member.websiteTitle || 'Profile'}`}
-                        >
-                          <span>💼</span>
-                        </a>
-                      )}
-                      <a
-                        href={`mailto:${member.email}`}
-                        className="social-link"
-                        title="Email"
-                        aria-label={`Email ${member.name}`}
-                      >
-                        <span>✉️</span>
-                      </a>
-                    </div>
-                  </div>
+                  <img
+                    src={member.image}
+                    alt={`${member.name} — ${member.role} at Eistatech`}
+                    loading="lazy"
+                  />
                 </div>
                 <div className="member-content">
-                  <h3>{member.name}</h3>
-                  <p className="member-role">{member.role}</p>
-                  <p className="member-bio">{member.bio}</p>
-                  <div className="member-skills">
-                    {member.skills.map((skill, index) => (
-                      <span key={index} className="skill-tag">{skill}</span>
-                    ))}
+                  <div className="member-identity">
+                    <h3>{member.name}</h3>
+                    <p className="member-role">{member.role}</p>
+                    <span className="member-company">{member.companyTitle}</span>
                   </div>
+                  <div className="member-actions">
+                    {member.website && (
+                      <a
+                        href={member.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="member-action-btn"
+                        title={member.websiteTitle}
+                        aria-label={`${member.name} ${member.websiteTitle}`}
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                          <polyline points="15 3 21 3 21 9" />
+                          <line x1="10" y1="14" x2="21" y2="3" />
+                        </svg>
+                        <span>Profile</span>
+                      </a>
+                    )}
+                    <a
+                      href={`mailto:${member.email}`}
+                      className="member-action-btn"
+                      title={`Email ${member.name}`}
+                      aria-label={`Email ${member.name}`}
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <polyline points="22 6 12 13 2 6" />
+                      </svg>
+                      <span>Email</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Operating Culture — Engineering & Execution Principles */}
+      <section className="culture-section">
+        <div className="container">
+          <div className="culture-header fade-in-up animate">
+            <span className="team-kicker">How We Operate</span>
+            <h2>Engineering &amp; Operating Culture</h2>
+            <p>Practical principles that govern every product release, client deployment, and lab partnership.</p>
+          </div>
+
+          <div className="culture-grid">
+            {CULTURE_PILLARS.map((item) => (
+              <div key={item.num} className="culture-item fade-in-up animate">
+                <div className="culture-media">
+                  <img src={item.image} alt={item.imageAlt} loading="lazy" />
+                  <span className="culture-media-num">{item.num}</span>
+                </div>
+                <div className="culture-item-body">
+                  <div className="culture-item-top">
+                    <div className="culture-icon-box" aria-hidden="true">
+                      {item.icon}
+                    </div>
+                    <h3>{item.title}</h3>
+                  </div>
+                  <p>{item.description}</p>
                 </div>
               </div>
             ))}
@@ -108,39 +205,25 @@ const Team = () => {
         </div>
       </section>
 
-      <section className="culture-section section">
+      {/* Compact Careers / Collaboration CTA */}
+      <section className="join-us">
         <div className="container">
-          <h2 className="text-center">Our Culture</h2>
-          <div className="culture-grid">
-            <div className="culture-item fade-in-up">
-              <div className="culture-icon">🚀</div>
-              <h3>Innovation First</h3>
-              <p>We encourage creative thinking and bold ideas that push the boundaries of what&apos;s possible in automation.</p>
+          <div className="team-cta-card fade-in-up animate">
+            <div>
+              <h2>Build With Eistatech</h2>
+              <p>
+                Interested in joining our engineering team, partnering on deployments, or backing our product roadmap?
+              </p>
             </div>
-            <div className="culture-item fade-in-up">
-              <div className="culture-icon">🤝</div>
-              <h3>Collaboration</h3>
-              <p>Teamwork is at our core. We believe that the best solutions come from diverse perspectives working together.</p>
-            </div>
-            <div className="culture-item fade-in-up">
-              <div className="culture-icon">📈</div>
-              <h3>Growth Mindset</h3>
-              <p>Continuous learning and professional development are essential to our success and innovation.</p>
-            </div>
-            <div className="culture-item fade-in-up">
-              <div className="culture-icon">🎯</div>
-              <h3>Impact Driven</h3>
-              <p>Every project we undertake aims to create meaningful, lasting positive impact for our clients and society.</p>
+            <div className="team-cta-actions">
+              <Link to="/contact" className="btn btn-primary">
+                Contact Leadership
+              </Link>
+              <Link to="/partners" className="btn btn-secondary">
+                Partners &amp; Investors
+              </Link>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="join-us section">
-        <div className="container text-center">
-          <h2>Join Our Team</h2>
-          <p>Are you passionate about automation, AI, and software innovation? We&apos;d love to hear from you.</p>
-          <Link to="/contact" className="btn btn-primary">Apply or Inquire</Link>
         </div>
       </section>
     </div>

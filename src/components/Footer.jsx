@@ -46,8 +46,8 @@ const Footer = () => {
             <ul>
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About Eistatech</Link></li>
-              <li><Link to="/portfolio">Portfolio &amp; Case Studies</Link></li>
               <li><Link to="/team">Leadership Team</Link></li>
+              <li><Link to="/partners">Partners &amp; Investors</Link></li>
               <li><Link to="/contact">Contact Us</Link></li>
             </ul>
           </div>
@@ -72,14 +72,14 @@ const Footer = () => {
           <div className="footer-map-frame">
             <iframe
               title="Eistatech Private Limited Nagpur Office Map"
-              src="https://maps.google.com/maps?q=52HQ%2BPQ4%2C%20Katol%20Rd%2C%20Vrindavan%20Colony%2C%20Nagpur%2C%20Maharashtra%20440013&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=21.17943234270712,79.03944823930253&t=&z=16&ie=UTF8&iwloc=&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             ></iframe>
           </div>
           <a
-            href="https://maps.google.com/?q=52HQ+PQ4,+Katol+Rd,+Vrindavan+Colony,+Nagpur,+Maharashtra+440013"
+            href="https://www.google.com/maps?q=21.17943234270712,79.03944823930253"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-map-link"

@@ -72,8 +72,8 @@
    ========================================================= */
 .about-stage-hero {
   position: relative;
-  min-height: 58vh;
-  padding: 5.5rem 0 4.5rem;
+  min-height: 36vh;
+  padding: 3rem 0 2.75rem;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -28,8 +28,8 @@ const Navbar = () => {
           <li><NavLink to="/services" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Services</NavLink></li>
           <li><NavLink to="/product" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Product</NavLink></li>
           <li><NavLink to="/about" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>About us</NavLink></li>
-          <li><NavLink to="/portfolio" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Portfolio</NavLink></li>
           <li><NavLink to="/team" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Team</NavLink></li>
+          <li><NavLink to="/partners" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Partners</NavLink></li>
           <li><NavLink to="/contact" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>Contact</NavLink></li>
         </ul>
 

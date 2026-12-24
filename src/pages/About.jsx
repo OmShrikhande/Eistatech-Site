@@ -68,8 +68,8 @@ const journeyMilestones = [
       'Officially attained Private Limited corporate status as Eistatech Private Limited — scaling operations into healthcare ERP with Parikshan HMS (trusted by Rainbow Medinova Diagnostic Services) and enterprise AI automation.',
     highlights: ['Eistatech Private Limited', 'Parikshan HMS & LIMS', 'Enterprise Scale'],
     isMajor: true,
-    linkTo: '/portfolio',
-    linkLabel: 'See Case Studies',
+    linkTo: '/product',
+    linkLabel: 'Explore Products',
   },
 ];
 
@@ -338,28 +338,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section className="about-cta-section section">
-        <div className="container">
-          <div className="about-cta-box fade-in-up">
-            <div>
-              <span className="about-section-kicker">BUILD WITH US</span>
-              <h2>Ready to Partner with Eistatech?</h2>
-              <p>
-                Whether you need Parikshan HMS for your diagnostic center, GeoPunch for your workforce, or an IoT &amp; Robotics lab for your school — let&apos;s build together.
-              </p>
-            </div>
-            <div className="about-cta-buttons">
-              <Link to="/contact" className="btn btn-primary">
-                Schedule a Consultation
-              </Link>
-              <Link to="/portfolio" className="btn btn-secondary">
-                View Case Studies
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

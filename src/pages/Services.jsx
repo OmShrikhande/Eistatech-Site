@@ -83,8 +83,8 @@ const SERVICES_DATA = [
       'Predictive maintenance to cut machine downtime',
     ],
     proof: 'ESP32 · PLC · MQTT · Industrial & Building IoT',
-    learnMoreTo: '/portfolio',
-    learnMoreLabel: 'See Case Studies',
+    learnMoreTo: '/product',
+    learnMoreLabel: 'Explore Viscous & IoT',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="12" cy="12" r="3" />
@@ -110,8 +110,8 @@ const SERVICES_DATA = [
       'Cloud & edge MLOps deployment pipelines',
     ],
     proof: 'Python · TensorFlow · OpenCV · Edge Inference',
-    learnMoreTo: '/portfolio',
-    learnMoreLabel: 'See AI Work',
+    learnMoreTo: '/product',
+    learnMoreLabel: 'Explore Drishti AI',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="4" y="4" width="16" height="16" rx="2" />
@@ -137,8 +137,8 @@ const SERVICES_DATA = [
       'One-click scheduled PDF & Excel audit exports',
     ],
     proof: 'Power BI · Python · SQL Warehousing',
-    learnMoreTo: '/portfolio',
-    learnMoreLabel: 'View Analytics',
+    learnMoreTo: '/product',
+    learnMoreLabel: 'See Analytics Suite',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M3 3v18h18" />
@@ -163,8 +163,8 @@ const SERVICES_DATA = [
       'Long-range telemetry & ground-control dashboards',
     ],
     proof: 'Flight Systems · Embedded AI · IoT Telemetry',
-    learnMoreTo: '/portfolio',
-    learnMoreLabel: 'View Portfolio',
+    learnMoreTo: '/contact',
+    learnMoreLabel: 'Discuss Drone Tech',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="5" cy="6" r="2.5" />
@@ -246,8 +246,8 @@ const SERVICES_DATA = [
       'Faculty enablement for modern engineering labs',
     ],
     proof: 'Nagpur Innovation Center · Practical Mentorship',
-    learnMoreTo: '/portfolio',
-    learnMoreLabel: 'View Programs',
+    learnMoreTo: '/contact',
+    learnMoreLabel: 'Book Workshop',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 18h6M10 22h4" />
@@ -721,8 +721,8 @@ const Services = () => {
               >
                 Send Service Request
               </button>
-              <Link to="/portfolio" className="btn cta-secondary-btn">
-                View Case Studies
+              <Link to="/product" className="btn cta-secondary-btn">
+                Explore Products
               </Link>
             </div>
           </div>

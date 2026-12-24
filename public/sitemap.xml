@@ -44,14 +44,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://eistatech.in/portfolio</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://eistatech.in/partners</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://eistatech.in/Gallery/school_iot_lab.png</image:loc>
-      <image:title>Eistatech Student STEM IoT Hardware Kits</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://eistatech.in/about</loc>

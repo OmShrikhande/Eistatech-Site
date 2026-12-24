@@ -202,29 +202,29 @@ export const seoPages = {
       ],
     },
   },
-  portfolio: {
-    path: '/portfolio',
-    title: 'Case Studies: Parikshan HMS & STEM | Eistatech',
+  partners: {
+    path: '/partners',
+    title: 'Partners & Investors | Eistatech Private Limited',
     description:
-      'See Eistatech deployments: Parikshan HMS at Rainbow Medinova Diagnostic Center & 500+ students in School STEM labs.',
+      'Become a technology partner, channel reseller, school STEM affiliate, or strategic investor with Eistatech Pvt. Ltd.',
     keywords:
-      'Eistatech Portfolio, Rainbow Medinova Diagnostic Center Case Study, Parikshan HMS Deployment, School Robotics STEM Program, Industrial IoT Case Studies, Smart Warehouse Management, Financial RPA, Smart City IoT India',
-    ogImage: `${SITE_URL}/og/og-portfolio.jpg`,
-    ogImageAlt: 'Eistatech Case Studies — Rainbow Medinova HMS & School STEM Impact',
+      'Eistatech Partners, Eistatech Investors, Parikshan HMS Reseller, GeoPunch Channel Partner, School Robotics Lab Partner, Tech Startup Investment Nagpur India',
+    ogImage: `${SITE_URL}/og/og-home.jpg`,
+    ogImageAlt: 'Partner & Invest with Eistatech Private Limited',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
         ORGANIZATION_SCHEMA,
         {
-          '@type': 'CollectionPage',
-          name: 'Eistatech Portfolio & Enterprise Case Studies',
-          url: `${SITE_URL}/portfolio`,
+          '@type': 'WebPage',
+          name: 'Partners & Investors — Eistatech Private Limited',
+          url: `${SITE_URL}/partners`,
           description:
-            'Real-world deployments in Healthcare ERP (Rainbow Medinova Diagnostic Center), School IoT & Robotics STEM education, Industrial Automation, and AI Analytics.',
+            'Strategic partnership and investor relations opportunities across Parikshan HMS, GeoPunch, Drishti AI, Viscous Fleet Tracker, and School STEM Robotics labs.',
         },
         makeBreadcrumb([
           { name: 'Home', path: '/' },
-          { name: 'Portfolio', path: '/portfolio' },
+          { name: 'Partners & Investors', path: '/partners' },
         ]),
       ],
     },
