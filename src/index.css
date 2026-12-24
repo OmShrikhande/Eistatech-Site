@@ -34,7 +34,7 @@ body {
   line-height: 1.6;
   color: var(--site-ink);
   background-color: var(--site-bg);
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 

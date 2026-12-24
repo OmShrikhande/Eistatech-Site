@@ -378,25 +378,27 @@ const Product = () => {
       <section className="products-compact-header">
         <div className="container">
           <div className="products-header-inner">
-            <div>
+            <div className="products-header-copy">
               <h1>Our Products</h1>
-              <p>Parikshan HMS, GeoPunch, Hotel Management, Drishti AI, Viscous Fleet Tracker &amp; Master Inventory Manager.</p>
+              <p>Parikshan HMS, GeoPunch, Hotel Management, Drishti AI, Viscous &amp; Master Inventory.</p>
             </div>
             <Link to="/contact" className="btn btn-primary products-demo-btn">
               Request Product Demo
             </Link>
           </div>
-
-          <div className="products-quick-jump" aria-label="Jump to product">
-            {products.map((prod, idx) => (
-              <a key={prod.id} href={`#product-${prod.id}`} className="quick-jump-pill">
-                <span>0{idx + 1}</span>
-                {prod.name.split(' — ')[0]}
-              </a>
-            ))}
-          </div>
         </div>
       </section>
+
+      <div className="products-quick-jump-wrap">
+        <div className="products-quick-jump" aria-label="Jump to product">
+          {products.map((prod, idx) => (
+            <a key={prod.id} href={`#product-${prod.id}`} className="quick-jump-pill">
+              <span>0{idx + 1}</span>
+              {prod.name.split(' — ')[0]}
+            </a>
+          ))}
+        </div>
+      </div>
 
       {/* Clean Left-Rail Ladder Showcase */}
       <div className="products-container products-ladder">

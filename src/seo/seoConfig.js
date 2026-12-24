@@ -233,21 +233,21 @@ export const seoPages = {
     path: '/about',
     title: 'About Eistatech Pvt. Ltd. | Full Form, Story & Journey',
     description:
-    'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Explore our story, mission, and Nagpur IT journey.',
+      'EISTATECH stands for Evolution . Innovation . Smart . Transformation . Automation. Explore our story and Nagpur IT journey.',
     keywords:
-    'Eistatech full form, EISTATECH full form, Evolution Innovation in Smart Technology and Automation, what does Eistatech stand for, About Eistatech Private Limited, Eistatech Nagpur, Indian Tech Startup, IoT AI Automation Company',
+      'Eistatech full form, EISTATECH full form, Evolution Innovation Smart Transformation Automation, what does Eistatech stand for, About Eistatech Private Limited, Eistatech Nagpur, Indian Tech Startup, IoT AI Automation Company',
     ogImage: `${SITE_URL}/og/og-home.jpg`,
-    ogImageAlt: 'About Eistatech Pvt. Ltd. — Evolution Innovation in Smart Technology and Automation',
+    ogImageAlt: 'About Eistatech Pvt. Ltd. — Evolution . Innovation . Smart . Transformation . Automation',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
         ORGANIZATION_SCHEMA,
         {
           '@type': 'AboutPage',
-          name: 'About Eistatech Private Limited — Evolution Innovation in Smart Technology and Automation',
+          name: 'About Eistatech Private Limited — Evolution . Innovation . Smart . Transformation . Automation',
           url: `${SITE_URL}/about`,
           description:
-            'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Founded in Nagpur, Eistatech Private Limited builds Parikshan HMS, GeoPunch, IoT, AI/ML, and School STEM Robotics labs.',
+            'EISTATECH stands for Evolution . Innovation . Smart . Transformation . Automation. Founded in Nagpur, Eistatech Private Limited builds Parikshan HMS, GeoPunch, IoT, AI/ML, and School STEM Robotics labs.',
           mainEntity: { '@id': `${SITE_URL}/#organization` },
         },
         {
@@ -258,7 +258,7 @@ export const seoPages = {
               name: 'What is the full form of EISTATECH?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Eistatech Private Limited is an enterprise software, healthcare HMS, IoT, AI/ML, and school robotics technology company in Nagpur, India.',
+                text: 'EISTATECH stands for Evolution . Innovation . Smart . Transformation . Automation. Eistatech Private Limited is an enterprise software, healthcare HMS, IoT, AI/ML, and school robotics technology company in Nagpur, India.',
               },
             },
             {
@@ -266,7 +266,7 @@ export const seoPages = {
               name: 'What does Eistatech Private Limited stand for?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Eistatech stands for Evolution Innovation in Smart Technology and Automation, reflecting its focus on Parikshan Hospital & Diagnostic ERP, GeoPunch attendance SaaS, IoT automation, AI/ML, and School STEM Robotics.',
+                text: 'Eistatech stands for Evolution Innovation Smart Transformation Automation, reflecting its focus on Parikshan Hospital & Diagnostic ERP, GeoPunch attendance SaaS, IoT automation, AI/ML, and School STEM Robotics.',
               },
             },
           ],

@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
-import birdLogo from '../assets/bird_logo.png';
 import './About.css';
 
 const journeyMilestones = [
@@ -77,31 +76,46 @@ const journeyMilestones = [
 const coreValues = [
   {
     num: '01',
-    icon: '🚀',
     title: 'Innovation',
-    description:
-      'We constantly push boundaries and embrace emerging technologies in AI, IoT, and cloud engineering to deliver forward-thinking solutions.',
+    description: 'Practical AI, IoT, and cloud engineering built for real operational impact.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+      </svg>
+    ),
   },
   {
     num: '02',
-    icon: '🤝',
     title: 'Collaboration',
-    description:
-      'We build lasting partnerships with hospitals, schools, and enterprises — working side-by-side to solve real operational bottlenecks.',
+    description: 'Long-term partnerships with hospitals, schools, and growing enterprises.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    ),
   },
   {
     num: '03',
-    icon: '💡',
     title: 'Excellence',
-    description:
-      'From clinical-grade LIMS accuracy to resilient hardware deployments, we engineer every system for reliability and measurable impact.',
+    description: 'Clinical-grade LIMS precision and resilient, production-tested deployments.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+      </svg>
+    ),
   },
   {
     num: '04',
-    icon: '🌍',
     title: 'Sustainability',
-    description:
-      'We design paperless, resource-efficient digital workflows and future-ready STEM programs that create long-term value.',
+    description: 'Paperless digital workflows and future-ready STEM education programs.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+      </svg>
+    ),
   },
 ];
 
@@ -122,177 +136,106 @@ const About = () => {
     <div className="about-page">
       <SEO pageKey="about" />
 
-      {/* Elevated Hero Identity Stage */}
+      {/* Minimal Animated Hero Stage */}
       <section className="about-stage-hero">
         <div className="about-hero-backdrop" aria-hidden="true">
-          <div className="about-hero-glow"></div>
+          <div className="about-hero-glow about-hero-glow-left"></div>
+          <div className="about-hero-glow about-hero-glow-right"></div>
           <div className="about-hero-grid"></div>
         </div>
-        <div className="container about-hero-inner">
-          <div className="about-hero-copy">
-            <span className="about-kicker">EST. 2024 · NAGPUR, MAHARASHTRA</span>
-            <h1>About Eistatech Pvt. Ltd.</h1>
-            <p className="about-hero-subtitle">
-              Pioneering Enterprise Software, Healthcare HMS, IoT, AI/ML &amp; School STEM Robotics from Nagpur, India — turning bold prototypes into production-grade technology.
-            </p>
-            <div className="about-hero-actions">
-              <a href="#company-journey" className="btn btn-primary about-hero-btn">
-                Explore Our Journey
-              </a>
-              <Link to="/product" className="btn btn-secondary about-hero-btn">
-                Flagship Products
-              </Link>
-              <Link to="/contact" className="about-text-link">
-                Talk to Our Team →
-              </Link>
-            </div>
-          </div>
-
-          <div className="about-identity-card">
-            <div className="identity-card-header">
-              <img src={birdLogo} alt="Eistatech Private Limited Mark" className="identity-logo" />
-              <div>
-                <div className="identity-title">Eistatech Private Limited</div>
-                <div className="identity-status">
-                  <span className="status-pulse"></span>
-                  Incorporated Technology Enterprise
-                </div>
-              </div>
-            </div>
-            <div className="identity-divider"></div>
-            <div className="identity-meta-grid">
-              <div className="identity-meta-item">
-                <span className="meta-label">Headquarters</span>
-                <strong>Nagpur, India</strong>
-              </div>
-              <div className="identity-meta-item">
-                <span className="meta-label">Flagship Platforms</span>
-                <strong>Parikshan HMS · GeoPunch</strong>
-              </div>
-            </div>
-            <div className="identity-fullform-box">
-              <span className="meta-label">EISTATECH Full Form</span>
-              <strong>Evolution Innovation in Smart Technology and Automation</strong>
-            </div>
-            <div className="identity-domain-chips">
-              <span>Healthcare ERP</span>
-              <span>Workforce SaaS</span>
-              <span>IoT &amp; AI/ML</span>
-              <span>School STEM Labs</span>
-            </div>
-          </div>
+        <div className="container about-hero-minimal">
+          <span className="about-kicker about-anim-kicker">ABOUT US · EST. 2024 · NAGPUR, INDIA</span>
+          <h1 className="about-brand-display about-anim-title">EISTATECH</h1>
+          <div className="about-brand-divider about-anim-divider" aria-hidden="true"></div>
+          <p className="about-brand-fullform about-anim-fullform" aria-label="Evolution. Innovation. Smart. Transformation. Automation">
+            <span><em>E</em>volution</span>
+            <span className="ff-dot" aria-hidden="true">.</span>
+            <span><em>I</em>nnovation</span>
+            <span className="ff-dot" aria-hidden="true">.</span>
+            <span><em>S</em>mart</span>
+            <span className="ff-dot" aria-hidden="true">.</span>
+            <span><em>T</em>ransformation</span>
+            <span className="ff-dot" aria-hidden="true">.</span>
+            <span><em>A</em>utomation</span>
+          </p>
+          <a href="#company-journey" className="about-scroll-cue about-anim-cue">
+            <span>Explore Our Journey</span>
+            <span className="cue-arrow" aria-hidden="true">↓</span>
+          </a>
         </div>
       </section>
 
-      {/* Mission & Vision Bento */}
-      <section className="about-mv-section section">
+      {/* Compact Corporate Overview: Mission, Vision, Story & Values */}
+      <section className="about-overview-section">
         <div className="container">
-          <div className="about-section-heading fade-in-up">
-            <span className="about-section-kicker">PURPOSE &amp; DIRECTION</span>
-            <h2>Driven by Mission, Guided by Vision</h2>
-          </div>
-          <div className="about-mv-grid">
-            <div className="about-mv-card mv-mission fade-in-up">
-              <div className="mv-card-top">
-                <div className="about-mv-icon">🎯</div>
-                <span className="mv-tag">Our Mission</span>
+          {/* Architectural Mission & Vision Split */}
+          <div className="about-mv-split fade-in-up">
+            <div className="mv-split-col">
+              <div className="mv-split-eyebrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <circle cx="12" cy="12" r="4" />
+                </svg>
+                <span>01 · OUR MISSION</span>
               </div>
-              <h3>Streamline Industries Through Intelligent Automation</h3>
+              <h2>Intelligent Automation at Scale</h2>
               <p>
-                To revolutionize healthcare, enterprises, and education through innovative software and automation technologies — streamlining operations, boosting accuracy, and driving sustainable growth.
+                Streamlining healthcare, enterprise operations, and education through reliable software, IoT, and AI systems built for measurable accuracy.
               </p>
-              <div className="mv-pillars">
-                <span>Operational Precision</span>
-                <span>Scalable Engineering</span>
-              </div>
             </div>
 
-            <div className="about-mv-card mv-vision fade-in-up">
-              <div className="mv-card-top">
-                <div className="about-mv-icon">🔮</div>
-                <span className="mv-tag">Our Vision</span>
+            <div className="mv-split-col">
+              <div className="mv-split-eyebrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <span>02 · OUR VISION</span>
               </div>
-              <h3>Empowering an Automated, Connected Future</h3>
+              <h2>Connected, Future-Ready Industries</h2>
               <p>
-                To become a trusted global leader in enterprise software, AI/ML, IoT automation, and hands-on STEM education — empowering organizations and young innovators to achieve their full potential.
+                Becoming a trusted technology partner in enterprise ERP, workforce automation, and practical school STEM labs across India and beyond.
               </p>
-              <div className="mv-pillars">
-                <span>Future-Ready Tech</span>
-                <span>Youth Innovation</span>
-              </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Story & Impact Metrics */}
-      <section className="about-story-section section">
-        <div className="container">
-          <div className="about-story-grid">
-            <div className="about-story-card fade-in-up">
-              <span className="about-section-kicker">OUR STORY &amp; MEANING</span>
-              <h2>From Hardware Prototypes to Enterprise Scale</h2>
-              <div className="eistatech-fullform-card">
-                <span className="fullform-badge">What Does EISTATECH Stand For?</span>
-                <p className="fullform-statement">
-                  <strong>EISTATECH</strong> stands for{' '}
-                  <strong>Evolution Innovation in Smart Technology and Automation</strong>.
-                </p>
-                <div className="fullform-breakdown" aria-label="EISTATECH Acronym Breakdown">
-                  <span><em>E</em>volution</span>
-                  <span><em>I</em>nnovation in</span>
-                  <span><em>S</em>mart</span>
-                  <span><em>T</em>echnology</span>
-                  <span><em>A</em>nd Automation</span>
-                </div>
-              </div>
+          {/* Compact Company Story + Inline Metrics Strip */}
+          <div className="about-story-compact fade-in-up">
+            <div className="story-compact-main">
+              <span className="story-compact-label">WHO WE ARE</span>
+              <h2>Built in Nagpur. Engineered for Real-World Scale.</h2>
               <p>
-                Founded in Nagpur, Maharashtra, <strong>Eistatech Private Limited</strong> (<em>Evolution Innovation in Smart Technology and Automation</em>) emerged from a vision to bridge the gap between traditional workflows and modern technology. From <Link to="/product">Parikshan Hospital &amp; Diagnostic Management ERP</Link> and <Link to="/product">GeoPunch workforce attendance software</Link> to <Link to="/services">IoT, AI automation, and School Robotics STEM labs</Link>, our solutions redefine how organizations operate.
+                <strong>Eistatech Private Limited</strong> (<em>Evolution . Innovation . Smart . Transformation . Automation</em>) bridges traditional workflows and modern engineering — delivering <Link to="/product">Parikshan HMS</Link>, <Link to="/product">GeoPunch</Link>, and <Link to="/services">IoT, AI &amp; School Robotics labs</Link> with measurable outcomes.
               </p>
-              <p>
-                Starting with a focused team of engineers and builders, we have evolved into an enterprise-ready technology company combining deep software architecture, embedded hardware, and artificial intelligence with a commitment to measurable real-world outcomes.
-              </p>
-              <div className="story-highlight-note">
-                <span className="note-dot"></span>
-                Powering clinical diagnostics at Rainbow Medinova &amp; training 500+ students across partner schools.
-              </div>
             </div>
 
-            <div className="about-stats-grid fade-in-up">
-              <div className="about-stat-tile">
-                <div className="about-stat-number">4+</div>
-                <div className="about-stat-label">Years R&amp;D Experience</div>
+            <div className="story-kpi-strip" aria-label="Company Metrics">
+              <div className="kpi-cell">
+                <strong>4+</strong>
+                <span>Years R&amp;D</span>
               </div>
-              <div className="about-stat-tile">
-                <div className="about-stat-number">50+</div>
-                <div className="about-stat-label">Team &amp; Mentors</div>
+              <div className="kpi-cell">
+                <strong>50+</strong>
+                <span>Team &amp; Mentors</span>
               </div>
-              <div className="about-stat-tile">
-                <div className="about-stat-number">15+</div>
-                <div className="about-stat-label">Custom Software Projects</div>
+              <div className="kpi-cell">
+                <strong>15+</strong>
+                <span>Software Systems</span>
               </div>
-              <div className="about-stat-tile accent-tile">
-                <div className="about-stat-number">500+</div>
-                <div className="about-stat-label">School STEM Students</div>
+              <div className="kpi-cell">
+                <strong>500+</strong>
+                <span>STEM Students</span>
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Core Values */}
-      <section className="about-values-section section">
-        <div className="container">
-          <div className="about-section-heading text-center fade-in-up">
-            <span className="about-section-kicker">WHAT DEFINES US</span>
-            <h2>Our Core Values</h2>
-          </div>
-          <div className="about-values-grid">
+          {/* Minimal 4-Column Core Values Strip */}
+          <div className="about-values-compact fade-in-up">
             {coreValues.map((val) => (
-              <div key={val.num} className="about-value-card fade-in-up">
-                <div className="value-card-head">
-                  <div className="about-value-icon">{val.icon}</div>
-                  <span className="value-num">{val.num}</span>
+              <div key={val.num} className="value-compact-item">
+                <div className="value-compact-top">
+                  <span className="value-compact-icon" aria-hidden="true">{val.icon}</span>
+                  <span className="value-compact-num">{val.num}</span>
                 </div>
                 <h3>{val.title}</h3>
                 <p>{val.description}</p>

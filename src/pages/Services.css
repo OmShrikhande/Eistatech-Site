@@ -41,12 +41,16 @@
 }
 
 /* =========================================================
-   Compact Direct Top Bar
+   Compact Direct Top Bar (Matches Product Top Bar height)
    ========================================================= */
 .services-top-bar {
+  width: 100%;
   background: var(--surface-card);
   border-bottom: 1px solid var(--border-subtle);
   padding: 1.5rem 0;
+  min-height: 112px;
+  display: flex;
+  align-items: center;
 }
 
 .top-bar-inner {
@@ -59,6 +63,7 @@
 
 .top-bar-copy h1 {
   font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  line-height: 1.25;
   font-weight: 700;
   color: var(--ink-900);
   margin-bottom: 0.25rem;
@@ -66,6 +71,7 @@
 
 .top-bar-copy p {
   font-size: 0.96rem;
+  line-height: 1.5;
   color: var(--ink-600);
   margin: 0;
 }
@@ -77,6 +83,7 @@
   border-radius: 10px;
   font-weight: 600;
   font-size: 0.92rem;
+  line-height: 1.4;
   box-shadow: 0 8px 20px rgba(10, 116, 238, 0.22);
 }
 

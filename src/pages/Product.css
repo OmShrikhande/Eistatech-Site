@@ -25,32 +25,36 @@
   --prod-accent: #38bdf8;
 }
 
-/* Compact Top Bar (Replaced bulky 60vh hero) */
+/* Compact Top Bar (Matches Services Top Bar height) */
 .products-compact-header {
   width: 100%;
   background: var(--prod-card);
   border-bottom: 1px solid var(--prod-border);
   padding: 1.5rem 0;
-  margin-bottom: 2rem;
+  min-height: 112px;
+  display: flex;
+  align-items: center;
 }
 
 .products-header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.5rem;
   flex-wrap: wrap;
 }
 
-.products-header-inner h1 {
+.products-header-copy h1 {
   font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  line-height: 1.25;
   font-weight: 700;
   color: var(--prod-ink);
   margin-bottom: 0.25rem;
 }
 
-.products-header-inner p {
+.products-header-copy p {
   font-size: 0.96rem;
+  line-height: 1.5;
   color: var(--prod-sub);
   margin: 0;
 }
@@ -60,13 +64,19 @@
   padding: 11px 22px;
   font-weight: 600;
   font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.products-quick-jump-wrap {
+  width: 100%;
+  max-width: 1180px;
+  padding: 1.75rem 20px 1.25rem;
 }
 
 .products-quick-jump {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin-top: 1.1rem;
 }
 
 .quick-jump-pill {
@@ -75,7 +85,7 @@
   gap: 6px;
   padding: 5px 12px;
   border-radius: 999px;
-  background: var(--prod-muted);
+  background: var(--prod-card);
   border: 1px solid var(--prod-border);
   color: var(--prod-ink);
   font-size: 0.8rem;
