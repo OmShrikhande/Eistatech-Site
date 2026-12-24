@@ -137,7 +137,7 @@ const Contact = () => {
                 <div className="info-icon">📞</div>
                 <div className="info-content">
                   <h3>Phone</h3>
-                  <p><a href="tel:+917058972300">+91 70589 72300</a></p>
+                  <p><a href="tel:+917820967204">+91 7820967204</a></p>
                 </div>
               </div>
               <div className="info-item">
@@ -283,7 +283,7 @@ const Contact = () => {
             </div>
             <div className="faq-item fade-in-up">
               <h3>What if I have questions before contacting?</h3>
-              <p>Feel free to reach out via email at eistatechofficial@gmail.com or phone at +91 70589 72300. Our team is always happy to discuss your needs and answer any questions.</p>
+              <p>Feel free to reach out via email at eistatechofficial@gmail.com or phone at +91 7820967204. Our team is always happy to discuss your needs and answer any questions.</p>
             </div>
             <div className="faq-item fade-in-up">
               <h3>Can I schedule a call directly?</h3>

@@ -22,7 +22,7 @@ const ORGANIZATION_SCHEMA = {
   },
   image: `${SITE_URL}/Logo.jpeg`,
   email: 'eistatechofficial@gmail.com',
-  telephone: '+91-70589-72300',
+  telephone: '+91-7820967204',
   foundingDate: '2025',
   address: BASE_ADDRESS,
   areaServed: [
@@ -52,7 +52,7 @@ const LOCAL_BUSINESS_SCHEMA = {
   name: 'Eistatech Private Limited',
   url: SITE_URL,
   image: `${SITE_URL}/Logo.jpeg`,
-  telephone: '+91-70589-72300',
+  telephone: '+91-7820967204',
   email: 'eistatechofficial@gmail.com',
   priceRange: '$$',
   address: BASE_ADDRESS,
@@ -231,22 +231,45 @@ export const seoPages = {
   },
   about: {
     path: '/about',
-    title: 'About Eistatech Pvt. Ltd. | Nagpur IT & AI Firm',
+    title: 'About Eistatech Pvt. Ltd. | Full Form, Story & Journey',
     description:
-      'Learn how Eistatech Pvt. Ltd. in Nagpur builds enterprise healthcare software, GeoPunch SaaS & School Robotics labs.',
+    'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Explore our story, mission, and Nagpur IT journey.',
     keywords:
-      'About Eistatech Private Limited, Eistatech Nagpur, Indian Tech Startup, IoT AI Automation Company, Parikshan HMS Creators, GeoPunch Founders, STEM Education Company India',
+    'Eistatech full form, EISTATECH full form, Evolution Innovation in Smart Technology and Automation, what does Eistatech stand for, About Eistatech Private Limited, Eistatech Nagpur, Indian Tech Startup, IoT AI Automation Company',
     ogImage: `${SITE_URL}/og/og-home.jpg`,
-    ogImageAlt: 'About Eistatech Pvt. Ltd. — Nagpur, India',
+    ogImageAlt: 'About Eistatech Pvt. Ltd. — Evolution Innovation in Smart Technology and Automation',
     schema: {
       '@context': 'https://schema.org',
       '@graph': [
         ORGANIZATION_SCHEMA,
         {
           '@type': 'AboutPage',
-          name: 'About Eistatech Private Limited',
+          name: 'About Eistatech Private Limited — Evolution Innovation in Smart Technology and Automation',
           url: `${SITE_URL}/about`,
+          description:
+            'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Founded in Nagpur, Eistatech Private Limited builds Parikshan HMS, GeoPunch, IoT, AI/ML, and School STEM Robotics labs.',
           mainEntity: { '@id': `${SITE_URL}/#organization` },
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is the full form of EISTATECH?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'EISTATECH stands for Evolution Innovation in Smart Technology and Automation. Eistatech Private Limited is an enterprise software, healthcare HMS, IoT, AI/ML, and school robotics technology company in Nagpur, India.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What does Eistatech Private Limited stand for?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Eistatech stands for Evolution Innovation in Smart Technology and Automation, reflecting its focus on Parikshan Hospital & Diagnostic ERP, GeoPunch attendance SaaS, IoT automation, AI/ML, and School STEM Robotics.',
+              },
+            },
+          ],
         },
         makeBreadcrumb([
           { name: 'Home', path: '/' },
@@ -302,7 +325,7 @@ export const seoPages = {
     path: '/contact',
     title: 'Contact Eistatech Pvt. Ltd. | Book a Live Demo',
     description:
-      'Contact Eistatech Pvt. Ltd. in Nagpur for Parikshan HMS demos, GeoPunch or School Robotics labs. Call +91 70589 72300.',
+      'Contact Eistatech Pvt. Ltd. in Nagpur for Parikshan HMS demos, GeoPunch or School Robotics labs. Call +91 7820967204.',
     keywords:
       'Contact Eistatech, Eistatech Nagpur Address, Parikshan HMS Demo, GeoPunch Support, School Robotics Lab Enquiry, IT Consultancy Nagpur, Katol Road Nagpur Tech Company',
     ogImage: `${SITE_URL}/og/og-home.jpg`,
@@ -341,7 +364,7 @@ export const seoPages = {
               name: 'What if I have questions before contacting?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Feel free to reach out via email at eistatechofficial@gmail.com or phone at +91 70589 72300. Our team is happy to answer any questions.',
+                text: 'Feel free to reach out via email at eistatechofficial@gmail.com or phone at +91 7820967204. Our team is happy to answer any questions.',
               },
             },
             {

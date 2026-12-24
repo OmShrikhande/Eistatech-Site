@@ -15,8 +15,8 @@ const Team = () => {
       imgStyle: { objectPosition: 'center' },
       bio: 'Visionary leader with 2+ years in tech innovation. Expert in strategic planning and business development.',
       skills: ['Leadership', 'Strategy', 'Business Development'],
-      website: 'https://www.linkedin.com/in/kuldeep-tiwari-959a3028a',
-      websiteTitle: 'LinkedIn',
+      website: 'https://portfolio-x5gb.vercel.app/',
+      websiteTitle: 'Portfolio',
       email: 'kdkuldeeptiwari26@gmail.com'
     },
     {

@@ -23,7 +23,7 @@ const Footer = () => {
             </p>
             <p>
               <span>Phone:</span>{' '}
-              <a href="tel:+917058972300">+91 70589 72300</a>
+              <a href="tel:+91 7820967204">+91 7820967204</a>
             </p>
             <p className="footer-address">
               52HQ+PQ4, Katol Rd, Vrindavan Colony, Nagpur, Maharashtra 440013, India
