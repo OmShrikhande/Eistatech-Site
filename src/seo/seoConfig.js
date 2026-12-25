@@ -58,8 +58,8 @@ const LOCAL_BUSINESS_SCHEMA = {
   address: BASE_ADDRESS,
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 21.1458,
-    longitude: 79.0882,
+    latitude: 21.17943234270712,
+    longitude: 79.03944823930253,
   },
   openingHoursSpecification: [
     {
@@ -96,7 +96,7 @@ export const seoPages = {
     description:
       'Eistatech Pvt. Ltd. builds Parikshan Hospital ERP, GeoPunch attendance SaaS, IoT automation & School Robotics labs.',
     keywords:
-      'Eistatech Private Limited, Eistatech Pvt. Ltd., Parikshan HMS, Hospital Management Software India, Diagnostic Lab Software, Pathology LIMS Software, GeoPunch Attendance App, IoT Automation Company Nagpur, AI Solutions India, School IoT Robotics STEM Lab',
+      'Eistatech Private Limited, Eistatech Pvt. Ltd., Medical Website ₹2999 New Year Sale, Clinic Website Design India, Hospital Website with .in Domain, Parikshan HMS, Hospital Management Software India, Diagnostic Lab Software, Pathology LIMS Software, GeoPunch Attendance App, IoT Automation Company Nagpur, AI Solutions India, School IoT Robotics STEM Lab',
     ogImage: `${SITE_URL}/og/og-home.jpg`,
     ogImageAlt: 'Eistatech Pvt. Ltd. — Smart Software, IoT & AI Solutions',
     schema: {
@@ -198,6 +198,70 @@ export const seoPages = {
         makeBreadcrumb([
           { name: 'Home', path: '/' },
           { name: 'Services', path: '/services' },
+        ]),
+      ],
+    },
+  },
+  medicalOffer: {
+    path: '/medical-website-offer',
+    title: 'Medical Website in ₹2,999 | New Year Sale · .in Domain, SEO & GEO | Eistatech',
+    description:
+      'New Year 2027 Medical Website Sale — Custom multi-language clinic, doctor, hospital & pathology lab website for ₹2,999 with 1-year free .in domain, hosting, SEO/GEO & free maintenance.',
+    keywords:
+      'Medical Website ₹2999, Clinic Website Design India, Doctor Website ₹2999, Hospital Website Package Nagpur, Diagnostic Lab Website .in Domain, Multi Language Medical Website, Healthcare SEO GEO Optimization, Free Hosting Clinic Website India',
+    ogImage: `${SITE_URL}/og/medical-website-offer.jpg`,
+    ogImageAlt: 'New Year Sale: Custom Multi-Language Medical Website for ₹2,999 by Eistatech',
+    schema: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        ORGANIZATION_SCHEMA,
+        LOCAL_BUSINESS_SCHEMA,
+        {
+          '@type': 'Service',
+          name: 'New Year Medical Website Package (Clinics, Doctors, Hospitals & Pathology Labs)',
+          serviceType: 'Customized Multi-Language Medical Website Development',
+          provider: { '@id': `${SITE_URL}/#organization` },
+          areaServed: [
+            { '@type': 'City', name: 'Nagpur' },
+            { '@type': 'State', name: 'Maharashtra' },
+            { '@type': 'Country', name: 'India' },
+          ],
+          offers: {
+            '@type': 'Offer',
+            name: 'New Year 2027 Medical Website Sale — ₹2,999 Complete Pack',
+            price: '2999',
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/InStock',
+            priceValidUntil: '2027-01-02',
+            url: `${SITE_URL}/medical-website-offer`,
+            description:
+              'All-inclusive customized medical website for doctors, clinics, hospitals, and pathology labs: 1 year free .in domain, 1 year free cloud hosting & SSL, SEO + local GEO boost, multi-language support (EN/HI/MR), and 1 year free maintenance.',
+          },
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'Who is eligible for the ₹2,999 New Year Website Sale?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'This New Year offer is exclusively for medical and healthcare fields: doctors, pharmacies & medical stores, clinics, polyclinics, hospitals, nursing homes, pathology labs, and diagnostic centers.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What is included in the ₹2,999 medical website package?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'The package includes a customized responsive medical website, 1 year free .in domain, 1 year free cloud hosting and SSL, SEO and local GEO optimization, Google Business Profile setup, multi-language support, and 1 year free maintenance.',
+              },
+            },
+          ],
+        },
+        makeBreadcrumb([
+          { name: 'Home', path: '/' },
+          { name: 'Medical Website ₹2,999 Offer', path: '/medical-website-offer' },
         ]),
       ],
     },

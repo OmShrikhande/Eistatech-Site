@@ -8,6 +8,7 @@ import Team from './pages/Team';
 import Partners from './pages/Partners';
 import Contact from './pages/Contact';
 import Product from './pages/Product';
+import MedicalOffer from './pages/MedicalOffer';
 import NotFound from './pages/NotFound';
 import './App.css';
 
@@ -23,6 +24,7 @@ function App() {
             <Route path="about" element={<About />} />
             <Route path="team" element={<Team />} />
             <Route path="partners" element={<Partners />} />
+            <Route path="medical-website-offer" element={<MedicalOffer />} />
             <Route path="contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Route>

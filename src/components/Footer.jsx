@@ -35,6 +35,7 @@ const Footer = () => {
           <div className="footer-nav-col">
             <h4>Solutions</h4>
             <ul>
+              <li><Link to="/medical-website-offer">Medical Website ₹2,999 Offer</Link></li>
               <li><Link to="/product">Parikshan HMS &amp; LIMS</Link></li>
               <li><Link to="/product">GeoPunch Attendance App</Link></li>
               <li><Link to="/services">School IoT &amp; Robotics Labs</Link></li>

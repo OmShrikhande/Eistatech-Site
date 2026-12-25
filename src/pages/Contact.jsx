@@ -1,5 +1,5 @@
 import { useEffect, useState, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import emailjs from 'emailjs-com';
 import SEO from '../components/SEO';
 import './Contact.css';
@@ -52,6 +52,9 @@ const Contact = () => {
     emailjs.init('Im_R2DL7YUIGuXvfb');
   }, []);
 
+  const [searchParams] = useSearchParams();
+  const isMedicalOfferQuery = searchParams.get('offer') === 'medical-2999';
+
   const formRef = useRef();
   const [openFaqIndex, setOpenFaqIndex] = useState(null);
   const [formData, setFormData] = useState({
@@ -59,8 +62,10 @@ const Contact = () => {
     organization: '',
     email: '',
     phone: '',
-    serviceType: 'custom_software',
-    message: '',
+    serviceType: isMedicalOfferQuery ? 'medical_website_2999' : 'custom_software',
+    message: isMedicalOfferQuery
+      ? 'Interested in the New Year ₹2,999 Medical Website package (.in domain, hosting, SEO/GEO, Google Business Profile, multi-language & 1-yr free maintenance).'
+      : '',
   });
 
   const [submitted, setSubmitted] = useState(false);
@@ -309,6 +314,7 @@ const Contact = () => {
                     required
                   >
                     <option value="custom_software">Custom Software Development</option>
+                    <option value="medical_website_2999">New Year ₹2,999 Medical Website Offer</option>
                     <option value="parikshan_hms">Parikshan HMS &amp; LIMS</option>
                     <option value="geopunch">GeoPunch Attendance SaaS</option>
                     <option value="hotel_management">Hotel Management Suite</option>

@@ -2,6 +2,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Navbar from './Navbar';
 import Footer from './Footer';
+import NewYearOfferModal from './NewYearOfferModal';
 import { useScrollEffect } from '../hooks/useScrollEffect';
 
 const Layout = () => {
@@ -17,6 +18,7 @@ const Layout = () => {
 
   return (
     <div className="layout">
+      <NewYearOfferModal />
       <Navbar />
       <main>
         <Outlet />
