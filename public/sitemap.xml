@@ -7,12 +7,17 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://eistatech.in/og/og-home.jpg</image:loc>
+      <image:title>Eistatech Pvt. Ltd. — Smart Software, IoT &amp; AI Solutions</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://eistatech.in/Logo.jpeg</image:loc>
       <image:title>Eistatech Private Limited Logo</image:title>
     </image:image>
     <image:image>
       <image:loc>https://eistatech.in/og/medical-website-offer.jpg</image:loc>
       <image:title>New Year Medical Website Sale ₹2,999 — 1 Year Free .in Domain, Hosting, SEO &amp; Multi-Language</image:title>
+      <image:caption>All-inclusive ₹2,999 custom medical website package for doctors, clinics, pharmacies, hospitals &amp; diagnostic labs in India</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://eistatech.in/Gallery/parikshan_dashboard.jpg</image:loc>
@@ -31,14 +36,17 @@
     <image:image>
       <image:loc>https://eistatech.in/og/medical-website-offer.jpg</image:loc>
       <image:title>Custom Multi-Language Medical Website in ₹2,999 — Clinic &amp; Hospital Web Package</image:title>
+      <image:caption>New Year 2027 Medical Website Sale by Eistatech: 1 year free .in domain, hosting &amp; SSL, Google Business Profile, SEO + Local GEO, EN/HI/MR multi-language &amp; 1 year free maintenance</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://eistatech.in/og/medical-clinic-showcase.jpg</image:loc>
       <image:title>Doctor &amp; Clinic Digital Website Package with Free .in Domain, Hosting, SEO &amp; GEO</image:title>
+      <image:caption>Built exclusively for doctors, pharmacies, medical stores, clinics, nursing homes, hospitals &amp; pathology labs in Nagpur, Maharashtra &amp; India</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://eistatech.in/projects/parikshan_hms.png</image:loc>
       <image:title>Healthcare Technology by Eistatech — Creators of Parikshan HMS</image:title>
+      <image:caption>Engineered by the creators of Parikshan Hospital &amp; Diagnostic LIMS ERP</image:caption>
     </image:image>
   </url>
   <url>
@@ -46,6 +54,10 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/og/og-product.jpg</image:loc>
+      <image:title>Parikshan HMS &amp; GeoPunch Attendance App by Eistatech Pvt. Ltd.</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://eistatech.in/Gallery/parikshan_dashboard.jpg</image:loc>
       <image:title>Parikshan HMS &amp; LIMS Dashboard</image:title>
@@ -60,6 +72,10 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eistatech.in/og/og-services.jpg</image:loc>
+      <image:title>Healthcare IT, AI, IoT &amp; School Robotics Labs by Eistatech</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://eistatech.in/Gallery/school_robotics.png</image:loc>
       <image:title>School IoT and Robotics Lab Setup</image:title>

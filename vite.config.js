@@ -28,6 +28,8 @@ function seoRouteHtmlPlugin() {
       for (const [key, page] of Object.entries(seoPages)) {
         if (key === 'notFound') continue
         const canonical = `${SITE_URL}${page.path === '/' ? '/' : page.path}`
+        const ogWidth = page.ogImageWidth || '1200'
+        const ogHeight = page.ogImageHeight || '630'
         let html = baseHtml
           .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${escapeAttr(page.title)}</title>`)
           .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/, () => `<link rel="canonical" href="${escapeAttr(canonical)}" />`)
@@ -37,7 +39,11 @@ function seoRouteHtmlPlugin() {
           .replace(/<meta property="og:description"[\s\S]*?content="[^"]*"\s*\/?>/, () => `<meta property="og:description" content="${escapeAttr(page.description)}" />`)
           .replace(/<meta property="og:url" content="[^"]*"\s*\/?>/, () => `<meta property="og:url" content="${escapeAttr(canonical)}" />`)
           .replace(/<meta property="og:image" content="[^"]*"\s*\/?>/, () => `<meta property="og:image" content="${escapeAttr(page.ogImage)}" />`)
+          .replace(/<meta property="og:image:secure_url" content="[^"]*"\s*\/?>/, () => `<meta property="og:image:secure_url" content="${escapeAttr(page.ogImage)}" />`)
+          .replace(/<meta property="og:image:width" content="[^"]*"\s*\/?>/, () => `<meta property="og:image:width" content="${escapeAttr(ogWidth)}" />`)
+          .replace(/<meta property="og:image:height" content="[^"]*"\s*\/?>/, () => `<meta property="og:image:height" content="${escapeAttr(ogHeight)}" />`)
           .replace(/<meta property="og:image:alt" content="[^"]*"\s*\/?>/, () => `<meta property="og:image:alt" content="${escapeAttr(page.ogImageAlt)}" />`)
+          .replace(/<meta name="twitter:url" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:url" content="${escapeAttr(canonical)}" />`)
           .replace(/<meta name="twitter:title" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:title" content="${escapeAttr(page.title)}" />`)
           .replace(/<meta name="twitter:description"[\s\S]*?content="[^"]*"\s*\/?>/, () => `<meta name="twitter:description" content="${escapeAttr(page.description)}" />`)
           .replace(/<meta name="twitter:image" content="[^"]*"\s*\/?>/, () => `<meta name="twitter:image" content="${escapeAttr(page.ogImage)}" />`)
