@@ -96,12 +96,14 @@ const Partners = () => {
     try {
       await emailjs.send('service_uosijpr', 'template_wcwmnel', {
         to_email: 'eistatechofficial@gmail.com',
-        from_name: formData.name,
-        from_email: formData.email,
-        organization: `${formData.organization}${formData.city ? ` (${formData.city})` : ''}`,
-        phone: formData.phone,
+        inquiry_role: inquiryRole,
+        from_name: formData.name.trim(),
+        from_email: formData.email.trim(),
+        organization: formData.organization.trim(),
+        phone: formData.phone.trim(),
+        city: formData.city.trim() || 'Not specified',
         service_type: `Partner / Investor: ${inquiryRole}`,
-        message: `[${inquiryRole}]\nCity/Region: ${formData.city || 'Not specified'}\n\n${formData.message}`,
+        message: formData.message.trim(),
       });
 
       setSent(true);

@@ -79,7 +79,7 @@
   position: relative;
   aspect-ratio: 4 / 4.2;
   overflow: hidden;
-  background: #1e293b;
+  background: radial-gradient(circle at 50% 35%, #374551 0%, #1e293b 78%);
 }
 
 .member-image img {
@@ -89,6 +89,12 @@
   object-position: center 16%;
   display: block;
   transition: transform 0.4s ease;
+}
+
+.member-image--cutout img {
+  box-sizing: border-box;
+  padding-top: 6%;
+  object-position: center top;
 }
 
 .team-member-card:hover .member-image img {

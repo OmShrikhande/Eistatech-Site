@@ -126,7 +126,7 @@ const Contact = () => {
         message: formData.message,
       };
 
-      await emailjs.send('service_uosijpr', 'template_wcwmnel', templateParams);
+      await emailjs.send('service_uosijpr', 'template_b4pxafr', templateParams);
 
       setSubmitted(true);
       setLoading(false);

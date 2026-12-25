@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import './Team.css';
-import kuldeepImg from '../assets/kuldeep-studio.jpg';
+import kuldeepImg from '../assets/kuldeep-studio.png';
 import omImg from '../assets/om-studio.jpg';
 import atharvaImg from '../assets/atharva-studio.jpg';
 
@@ -72,6 +72,7 @@ const Team = () => {
       role: 'CEO & Founder',
       companyTitle: 'Eistatech Private Limited',
       image: kuldeepImg,
+      imageClass: 'member-image--cutout',
       website: 'https://portfolio-x5gb.vercel.app/',
       websiteTitle: 'Executive Profile',
       email: 'kdkuldeeptiwari26@gmail.com',
@@ -123,7 +124,7 @@ const Team = () => {
           <div className="team-grid">
             {teamMembers.map((member) => (
               <article key={member.id} className="team-member-card fade-in-up animate">
-                <div className="member-image">
+                <div className={`member-image${member.imageClass ? ` ${member.imageClass}` : ''}`}>
                   <img
                     src={member.image}
                     alt={`${member.name} — ${member.role} at Eistatech`}

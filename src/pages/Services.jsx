@@ -345,7 +345,7 @@ const Services = () => {
     setSendError('');
 
     try {
-      await emailjs.send('service_uosijpr', 'template_wcwmnel', {
+      await emailjs.send('service_uosijpr', 'template_b4pxafr', {
         to_email: 'eistatechofficial@gmail.com',
         from_name: requestForm.name,
         from_email: requestForm.email,
