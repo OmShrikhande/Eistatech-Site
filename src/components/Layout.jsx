@@ -18,8 +18,8 @@ const Layout = () => {
 
   return (
     <div className="layout">
-      <NewYearOfferModal />
       <Navbar />
+      <NewYearOfferModal />
       <main>
         <Outlet />
       </main>

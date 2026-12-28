@@ -54,7 +54,8 @@
 .navbar-logo {
   font-size: 1.35rem;
   font-weight: bold;
-  color: #0a74ee; /* blue */
+  color: #0a74ee;
+  /* blue */
   text-decoration: none;
   display: flex;
   align-items: center;
